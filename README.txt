@@ -16,6 +16,7 @@ What is here
 fusion/            the analysis package (fusion arms, reliability estimator, fair comparison, intervals, selective prediction)
 scripts/           one script per analysis, table or figure
 tests/             unit tests (pytest)
+data/              the derived posteriors the analyses read (29 MB, no raw EEG) and the scoring code that produced them
 output/tables/     supplementary tables as CSV
 output/revision/   result files written by the scripts (JSON and text)
 output/figures/    figures as PDF
@@ -23,16 +24,15 @@ output/*.txt, *.json   results of the earlier controller analyses
 requirements.txt   package versions used
 
 Data. The inputs are derived posteriors (neural posteriors, language-model prior posteriors for all 24 priors and per-selection
-fusion outcomes; no raw EEG) computed from the open BigP3BCI archive. They are available to reviewers and will be deposited in a
-public Zenodo archive with a citable DOI on acceptance. The scoring and decoder code that produced them (authorship/) is part of
-that archive.
+fusion outcomes; 29 MB, no raw EEG) computed from the open BigP3BCI archive. They are in data/ (data/README.txt describes every
+file; data/SHA256SUMS.txt lists checksums), together with the scoring and decoder code that produced them (data/authorship/).
+A citable Zenodo archive with a DOI will be deposited on acceptance.
 
 Reproducing the analyses
 ========================
 
-1. Data. Unpack the derived-posterior bundle (its README.txt describes it). The folder that holds authorship/ and
-   output/intermediate/ is the data root:
-       export FUSION_COMPANION_ROOT=<path to the bundle folder>
+1. Data. The folder data/ holds authorship/ and output/intermediate/ and is the data root (data/README.txt describes it):
+       export FUSION_COMPANION_ROOT="$(pwd)/data"
 2. Environment. Python 3.12.9 and the versions in requirements.txt. scikit-learn's GroupKFold assigns folds differently
    in different releases, so use scikit-learn 1.9.1 to reproduce the reported values exactly.
 3. Tests:  pytest -q
@@ -42,7 +42,7 @@ Reproducing the analyses
    Outputs go to output/revision, output/tables and output/figures; the files shipped here are the ones used in the paper.
    Random seeds are set inside the scripts (20260820 for the analyses, 20260821 for random fold assignments,
    20260822 for the re-scoring sample). The scripts that call a language model (decoded-history replay and
-   run_revision_precision_check.py) download the model from its public repository; the other scripts only read the bundle.
+   run_revision_precision_check.py) download the model from its public repository; the other scripts only read data/.
 5. Table and figure scripts: build_etables.py, build_revision_tables.py, build_figures.py and build_revision_figures.py.
 
 Scripts and what each does (first lines of each script's description)
