@@ -12,7 +12,42 @@ LABEL, MUTED = "#2B2B2B", "#6B7280"
 OKABE = ["#E69F00", "#D55E00", "#CC79A7", "#0072B2", "#009E73", "#56B4E9", "#999999"]
 
 
+# Reader-facing names for the 24 priors, matching the manuscript text. Full repository identifiers stay in the
+# supplementary tables (eTables 15 and 24). A prior without an entry raises, so a new prior cannot reach a figure unnamed.
+PRIOR_DISPLAY = {
+    "ngram5": "5-gram, add-k",
+    "ngram5_kn": "5-gram, Kneser-Ney",
+    "ngram5_wiki_kn": "5-gram, KN (WikiText)",
+    "gpt2": "GPT-2",
+    "gpt2-large": "GPT-2 large",
+    "Qwen/Qwen2.5-1.5B": "Qwen2.5-1.5B",
+    "Qwen/Qwen2.5-3B": "Qwen2.5-3B",
+    "Qwen/Qwen2.5-14B": "Qwen2.5-14B",
+    "Qwen/Qwen2.5-32B": "Qwen2.5-32B",
+    "Qwen/Qwen3.5-27B": "Qwen3.5-27B",
+    "Qwen/Qwen3.6-35B-A3B": "Qwen3.6-35B-A3B",
+    "google/gemma-2-2b-it": "Gemma-2-2B",
+    "google/gemma-2-9b": "Gemma-2-9B",
+    "google/gemma-2-27b": "Gemma-2-27B",
+    "google/gemma-4-12b-it": "Gemma-4-12B",
+    "google/recurrentgemma-2b": "RecurrentGemma-2B",
+    "state-spaces/mamba-2.8b-hf": "Mamba-2.8B",
+    "allenai/OLMo-2-1124-7B-Instruct": "OLMo-2-7B",
+    "mistralai/Mistral-7B-v0.3": "Mistral-7B",
+    "mistralai/Mixtral-8x7B-v0.1": "Mixtral-8x7B",
+    "meta-llama/Llama-3.1-8B-Instruct": "Llama-3.1-8B",
+    "EleutherAI/pythia-12b": "Pythia-12B",
+    "deepseek-ai/DeepSeek-V2-Lite": "DeepSeek-V2-Lite",
+    "openai/gpt-oss-20b": "gpt-oss-20b",
+}
+
+
+def display_name(prior: str) -> str:
+    return PRIOR_DISPLAY[prior]
+
+
 def set_style():
+    plt.rcdefaults()   # a figure never inherits the style of one drawn before it in the same process
     plt.rcParams.update({
         "font.family": "sans-serif",
         "font.sans-serif": ["Helvetica", "Helvetica Neue", "Arial", "DejaVu Sans"],

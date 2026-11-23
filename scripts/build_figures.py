@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import numpy as np
 from fusion.net_gain import orient_adaptive_minus_fixed
-from figure_kit import set_style, save, panel, faint_grid, BLUE, GREY, SALMON, LABEL, MUTED
+from figure_kit import set_style, save, panel, faint_grid, display_name, BLUE, GREY, SALMON, LABEL, MUTED
 from hochberg_kit import (
     apply_style as hochberg_style, save as hochberg_save, panel as hochberg_panel,
     heatmap_values, INK, KEY, ERROR, CONTEXT, ACCENT3, MUTED as H_MUTED,
@@ -90,7 +90,7 @@ def figure2_deepdive():
     pad = span * 0.08
     shared_xlim_naive = (min(all_bounds) - pad, max(all_bounds) + pad)
 
-    fig, axes = plt.subplots(2, 2, figsize=(7.2, 6.2), sharex="row")
+    fig, axes = plt.subplots(2, 2, figsize=(6.3, 6.0), sharex="row")
 
     for col, (prior, letter_top, letter_bottom) in enumerate(priors):
         # Top row: naive comparison against beta = 1.
@@ -137,7 +137,7 @@ def figure2_deepdive():
 
     axes[0, 0].set_xlabel("Difference in net correct gain (naive, beta = 1)")
     axes[0, 1].set_xlabel("Difference in net correct gain (naive, beta = 1)")
-    fig.subplots_adjust(wspace=0.2, hspace=0.55, top=0.88)
+    fig.subplots_adjust(wspace=0.28, hspace=0.55, top=0.88)
     hochberg_save(fig, str(FIG_DIR / "Figure3"))   # anchor deep dive (Figure 3 in the revised numbering)
 
 
@@ -157,10 +157,8 @@ def efigure3_ladder_prior_capture():
         hi = -r["lower"]
         items.append((r["prior_model"], point, lo, hi))
     items.sort(key=lambda x: x[1])
-    n_favor_fixed = sum(1 for _, point, lo, hi in items if lo > 0)
-    n_favor_adaptive = sum(1 for _, point, lo, hi in items if hi < 0)
 
-    fig, ax = plt.subplots(figsize=(5.2, 7.8))
+    fig, ax = plt.subplots(figsize=(5.5, 5.5))
     ys = np.arange(len(items))[::-1]
     for y, (name, point, lo, hi) in zip(ys, items):
         ax.errorbar(point, y, xerr=[[point - lo], [hi - point]], fmt="o", color=MUTED,
@@ -168,13 +166,10 @@ def efigure3_ladder_prior_capture():
     ax.axvline(0, color="#9CA3AF", lw=0.7, linestyle="--", zorder=1)
     faint_grid(ax, axis="x")
     ax.set_yticks(ys)
-    ax.set_yticklabels([name for name, *_ in items], fontsize=7.5)
-    ax.set_xlabel(
-        f"Adaptive minus fixed prior-capture rate (positive = adaptive causes more harm)\n"
-        f"{n_favor_fixed}/{len(items)} favored fixed, {n_favor_adaptive}/{len(items)} favored adaptive (uncorrected; S1.4)",
-        fontsize=8.5, labelpad=8,
-    )
-    ax.set_ylim(-2.4, len(items) - 0.2)
+    ax.set_yticklabels([display_name(name) for name, *_ in items], fontsize=8)
+    ax.tick_params(axis="x", labelsize=8)
+    ax.set_xlabel("Adaptive minus fixed prior-capture rate\n(positive = adaptive causes more harm)", fontsize=8, labelpad=6)
+    ax.set_ylim(-0.7, len(items) - 0.3)
     for spine in ["left"]:
         ax.spines[spine].set_visible(False)
     ax.tick_params(axis="y", length=0)
@@ -196,9 +191,8 @@ def efigure2_ladder_fused_correct():
         hi = -r["lower"]
         items.append((r["prior_model"], point, lo, hi))
     items.sort(key=lambda x: x[1])
-    n_favor_adaptive = sum(1 for _, point, lo, hi in items if point > 0)
 
-    fig, ax = plt.subplots(figsize=(5.2, 7.8))
+    fig, ax = plt.subplots(figsize=(5.5, 5.5))
     ys = np.arange(len(items))[::-1]
     for y, (name, point, lo, hi) in zip(ys, items):
         ax.errorbar(point, y, xerr=[[point - lo], [hi - point]], fmt="o", color=MUTED,
@@ -206,13 +200,10 @@ def efigure2_ladder_fused_correct():
     ax.axvline(0, color="#9CA3AF", lw=0.7, linestyle="--", zorder=1)
     faint_grid(ax, axis="x")
     ax.set_yticks(ys)
-    ax.set_yticklabels([name for name, *_ in items], fontsize=7.5)
-    ax.set_xlabel(
-        f"Adaptive minus fixed fused-correctness rate\n"
-        f"{n_favor_adaptive}/{len(items)} favored adaptive fusion (uncorrected; S1.4)",
-        fontsize=8.5, labelpad=8,
-    )
-    ax.set_ylim(-2.4, len(items) - 0.2)
+    ax.set_yticklabels([display_name(name) for name, *_ in items], fontsize=8)
+    ax.tick_params(axis="x", labelsize=8)
+    ax.set_xlabel("Adaptive minus fixed fused-correctness rate", fontsize=8, labelpad=6)
+    ax.set_ylim(-0.7, len(items) - 0.3)
     for spine in ["left"]:
         ax.spines[spine].set_visible(False)
     ax.tick_params(axis="y", length=0)
@@ -342,7 +333,7 @@ def efigure1_transport():
             ax.axvline(0, color="#9CA3AF", lw=0.7, linestyle="--", zorder=1)
             faint_grid(ax, axis="x")
             ax.set_yticks(np.arange(len(rows))[::-1])
-            ax.set_yticklabels([r["held_out_study"] for r in rows])
+            ax.set_yticklabels([r["held_out_study"].replace("Study", "Study ") for r in rows])
             ax.set_xlabel(outcome_xlabel[outcome], fontsize=8)
             panel(ax, panel_letters[row][col])
             ax.tick_params(axis="y", length=0)
