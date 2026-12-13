@@ -1,0 +1,16 @@
+Fold sensitivity over 30 random participant-fold assignments (24 priors)
+n_identical                              min 7.00000 median 9.00000 max 12.00000 mean 9.46667
+n_favour_adaptive                        min 0.00000 median 1.00000 max 2.00000 mean 0.60000
+n_favour_fixed                           min 0.00000 median 0.00000 max 1.00000 mean 0.03333
+n_cross_zero                             min 11.00000 median 14.00000 max 16.00000 mean 13.90000
+n_participant_only_favour_adaptive       min 1.00000 median 2.00000 max 3.00000 mean 2.20000
+n_participant_only_favour_fixed          min 0.00000 median 1.00000 max 5.00000 mean 1.16667
+pooled_mean                              min -0.00026 median 0.00025 max 0.00080 mean 0.00026
+pooled_mean_ci_lower                     min -0.00130 median -0.00055 max -0.00004 mean -0.00056
+pooled_mean_ci_upper                     min 0.00075 median 0.00122 max 0.00186 mean 0.00121
+auroc_three_feature                      min 0.83275 median 0.85095 max 0.86974 mean 0.85000
+n_simultaneous_band_excludes_zero        min 0.00000 median 0.00000 max 0.00000 mean 0.00000
+n_non_identical                          min 12.00000 median 15.00000 max 17.00000 mean 14.53333
+inside +-0.005 among non-identical        min 4 median 6 max 10
+inside +-0.010 among non-identical        min 10 median 12 max 15
+inside +-0.020 among non-identical        min 12 median 14 max 17

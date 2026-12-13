@@ -64,5 +64,21 @@ def test_replay_decoded_history_raises_if_a_required_column_is_missing():
 
 
 def test_build_prior_object_rejects_unsupported_prior_model():
-    with pytest.raises(ValueError, match="gpt2 or ngram5_kn"):
+    with pytest.raises(ValueError, match="decoded-history replay supports"):
         build_prior_object("some-other-model")
+
+
+def test_build_prior_object_scores_transformers_on_cpu_in_float32(monkeypatch):
+    import authorship.priors as priors
+
+    calls = []
+
+    class _Recorder:
+        def __init__(self, *args, **kwargs):
+            calls.append((args, kwargs))
+
+    monkeypatch.setattr(priors, "TransformerPrior", _Recorder)
+    for name in ("gpt2", "Qwen/Qwen2.5-1.5B"):
+        build_prior_object(name)
+    assert calls == [(("gpt2",), {"device": "cpu", "dtype": "float32"}),
+                     (("Qwen/Qwen2.5-1.5B",), {"device": "cpu", "dtype": "float32"})]

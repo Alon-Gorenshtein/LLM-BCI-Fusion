@@ -1,0 +1,626 @@
+{
+ "range": [
+  0.25,
+  4.0
+ ],
+ "grid": [
+  0.25,
+  0.5,
+  1.0,
+  2.0,
+  4.0
+ ],
+ "tolerance": 1e-12,
+ "priors": {
+  "EleutherAI/pythia-12b": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 85,
+   "open_symbol_absent_from_grid_tie_set": 85,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 85,
+   "share_one_symbol": {
+    "grid_argmax": 0.6391935962051586,
+    "open": 0.6391935962051586,
+    "closed": 0.6391935962051586
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.2955825674473762,
+    "open": 0.2757189445597391,
+    "closed": 0.2757189445597391
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.06522383634746516,
+    "open": 0.08508745923510229,
+    "closed": 0.08508745923510229
+   }
+  },
+  "Qwen/Qwen2.5-1.5B": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 91,
+   "open_symbol_absent_from_grid_tie_set": 91,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 91,
+   "share_one_symbol": {
+    "grid_argmax": 0.6377112362881707,
+    "open": 0.6377112362881707,
+    "closed": 0.6377112362881707
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.3041802549659057,
+    "open": 0.28194485621108806,
+    "closed": 0.28194485621108806
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.058108508745923514,
+    "open": 0.08034390750074118,
+    "closed": 0.08034390750074118
+   }
+  },
+  "Qwen/Qwen2.5-14B": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 107,
+   "open_symbol_absent_from_grid_tie_set": 107,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 107,
+   "share_one_symbol": {
+    "grid_argmax": 0.6368218203379781,
+    "open": 0.6368218203379781,
+    "closed": 0.6368218203379781
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.30002964719833974,
+    "open": 0.2757189445597391,
+    "closed": 0.2757189445597391
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.06314853246368218,
+    "open": 0.08745923510228283,
+    "closed": 0.08745923510228283
+   }
+  },
+  "Qwen/Qwen2.5-32B": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 97,
+   "open_symbol_absent_from_grid_tie_set": 97,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 97,
+   "share_one_symbol": {
+    "grid_argmax": 0.6391935962051586,
+    "open": 0.6391935962051586,
+    "closed": 0.6391935962051586
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.2973613993477616,
+    "open": 0.27423658464275125,
+    "closed": 0.27423658464275125
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.06344500444707975,
+    "open": 0.08656981915209012,
+    "closed": 0.08656981915209012
+   }
+  },
+  "Qwen/Qwen2.5-3B": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 100,
+   "open_symbol_absent_from_grid_tie_set": 100,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 100,
+   "share_one_symbol": {
+    "grid_argmax": 0.5938333827453306,
+    "open": 0.5938333827453306,
+    "closed": 0.5938333827453306
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.3320486214052772,
+    "open": 0.3104061666172547,
+    "closed": 0.3104061666172547
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.07411799584939223,
+    "open": 0.09576045063741477,
+    "closed": 0.09576045063741477
+   }
+  },
+  "Qwen/Qwen3.5-27B": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 74,
+   "open_symbol_absent_from_grid_tie_set": 74,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 74,
+   "share_one_symbol": {
+    "grid_argmax": 0.6723984583456863,
+    "open": 0.6723984583456863,
+    "closed": 0.6723984583456863
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.270975392825378,
+    "open": 0.25348354580492144,
+    "closed": 0.25348354580492144
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.056626148828935664,
+    "open": 0.07411799584939223,
+    "closed": 0.07411799584939223
+   }
+  },
+  "Qwen/Qwen3.6-35B-A3B": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 92,
+   "open_symbol_absent_from_grid_tie_set": 92,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 92,
+   "share_one_symbol": {
+    "grid_argmax": 0.6460124518233027,
+    "open": 0.6460124518233027,
+    "closed": 0.6460124518233027
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.28668840794544914,
+    "open": 0.2665283130744145,
+    "closed": 0.2665283130744145
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.06729914023124815,
+    "open": 0.08745923510228283,
+    "closed": 0.08745923510228283
+   }
+  },
+  "allenai/OLMo-2-1124-7B-Instruct": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 96,
+   "open_symbol_absent_from_grid_tie_set": 96,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 96,
+   "share_one_symbol": {
+    "grid_argmax": 0.5386895938333828,
+    "open": 0.5386895938333828,
+    "closed": 0.5386895938333828
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.38126297064927367,
+    "open": 0.3605099318114438,
+    "closed": 0.3605099318114438
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.08004743551734361,
+    "open": 0.10080047435517343,
+    "closed": 0.10080047435517343
+   }
+  },
+  "deepseek-ai/DeepSeek-V2-Lite": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 72,
+   "open_symbol_absent_from_grid_tie_set": 72,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 72,
+   "share_one_symbol": {
+    "grid_argmax": 0.6543136673584347,
+    "open": 0.6543136673584347,
+    "closed": 0.6543136673584347
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.2855025200118589,
+    "open": 0.268900088941595,
+    "closed": 0.268900088941595
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.06018381262970649,
+    "open": 0.07678624369997035,
+    "closed": 0.07678624369997035
+   }
+  },
+  "google/gemma-2-27b": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 69,
+   "open_symbol_absent_from_grid_tie_set": 69,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 69,
+   "share_one_symbol": {
+    "grid_argmax": 0.6818855618144085,
+    "open": 0.6818855618144085,
+    "closed": 0.6818855618144085
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.2623777053068485,
+    "open": 0.24577527423658466,
+    "closed": 0.24577527423658466
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.05573673287874296,
+    "open": 0.07233916394900682,
+    "closed": 0.07233916394900682
+   }
+  },
+  "google/gemma-2-2b-it": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 159,
+   "open_symbol_absent_from_grid_tie_set": 159,
+   "closed_differs_from_open": 2,
+   "grid_has_tie": 2,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 159,
+   "share_one_symbol": {
+    "grid_argmax": 0.5369107619329974,
+    "open": 0.5369107619329974,
+    "closed": 0.5369107619329974
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.3697005632967685,
+    "open": 0.3338274533056626,
+    "closed": 0.33353098132226505
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.09338867477023421,
+    "open": 0.12926178476134007,
+    "closed": 0.12955825674473762
+   }
+  },
+  "google/gemma-2-9b": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 129,
+   "open_symbol_absent_from_grid_tie_set": 129,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 129,
+   "share_one_symbol": {
+    "grid_argmax": 0.5715979839905129,
+    "open": 0.5715979839905129,
+    "closed": 0.5715979839905129
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.3370886451230359,
+    "open": 0.30862733471686926,
+    "closed": 0.30862733471686926
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.09131337088645124,
+    "open": 0.11977468129261785,
+    "closed": 0.11977468129261785
+   }
+  },
+  "google/gemma-4-12b-it": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 83,
+   "open_symbol_absent_from_grid_tie_set": 83,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 83,
+   "share_one_symbol": {
+    "grid_argmax": 0.6128075896827749,
+    "open": 0.6128075896827749,
+    "closed": 0.6128075896827749
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.3024014230655203,
+    "open": 0.2843166320782686,
+    "closed": 0.2843166320782686
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.08479098725170471,
+    "open": 0.10287577823895643,
+    "closed": 0.10287577823895643
+   }
+  },
+  "google/recurrentgemma-2b": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 68,
+   "open_symbol_absent_from_grid_tie_set": 68,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 68,
+   "share_one_symbol": {
+    "grid_argmax": 0.6753631781796621,
+    "open": 0.6753631781796621,
+    "closed": 0.6753631781796621
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.2665283130744145,
+    "open": 0.25022235398754816,
+    "closed": 0.25022235398754816
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.058108508745923514,
+    "open": 0.07441446783278981,
+    "closed": 0.07441446783278981
+   }
+  },
+  "gpt2": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 66,
+   "open_symbol_absent_from_grid_tie_set": 66,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 66,
+   "share_one_symbol": {
+    "grid_argmax": 0.668544322561518,
+    "open": 0.668544322561518,
+    "closed": 0.668544322561518
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.27631188852653427,
+    "open": 0.26000592943966794,
+    "closed": 0.26000592943966794
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.05514378891194782,
+    "open": 0.07144974799881411,
+    "closed": 0.07144974799881411
+   }
+  },
+  "gpt2-large": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 85,
+   "open_symbol_absent_from_grid_tie_set": 85,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 85,
+   "share_one_symbol": {
+    "grid_argmax": 0.6640972428105544,
+    "open": 0.6640972428105544,
+    "closed": 0.6640972428105544
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.2807589682774978,
+    "open": 0.2614882893566558,
+    "closed": 0.2614882893566558
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.05514378891194782,
+    "open": 0.07441446783278981,
+    "closed": 0.07441446783278981
+   }
+  },
+  "meta-llama/Llama-3.1-8B-Instruct": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 75,
+   "open_symbol_absent_from_grid_tie_set": 75,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 75,
+   "share_one_symbol": {
+    "grid_argmax": 0.6445300919063148,
+    "open": 0.6445300919063148,
+    "closed": 0.6445300919063148
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.2846131040616662,
+    "open": 0.2671212570412096,
+    "closed": 0.2671212570412096
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.07085680403201898,
+    "open": 0.08834865105247554,
+    "closed": 0.08834865105247554
+   }
+  },
+  "mistralai/Mistral-7B-v0.3": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 54,
+   "open_symbol_absent_from_grid_tie_set": 54,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 54,
+   "share_one_symbol": {
+    "grid_argmax": 0.7213163356062852,
+    "open": 0.7213163356062852,
+    "closed": 0.7213163356062852
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.23154461903350135,
+    "open": 0.21909279573080345,
+    "closed": 0.21909279573080345
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.04713904536021346,
+    "open": 0.059590868662911356,
+    "closed": 0.059590868662911356
+   }
+  },
+  "mistralai/Mixtral-8x7B-v0.1": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 55,
+   "open_symbol_absent_from_grid_tie_set": 55,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 55,
+   "share_one_symbol": {
+    "grid_argmax": 0.7127186480877558,
+    "open": 0.7127186480877558,
+    "closed": 0.7127186480877558
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.2356952268010673,
+    "open": 0.22413281944856212,
+    "closed": 0.22413281944856212
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.051586125111176995,
+    "open": 0.06314853246368218,
+    "closed": 0.06314853246368218
+   }
+  },
+  "ngram5": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 46,
+   "open_symbol_absent_from_grid_tie_set": 46,
+   "closed_differs_from_open": 4,
+   "grid_has_tie": 4,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 46,
+   "share_one_symbol": {
+    "grid_argmax": 0.722798695523273,
+    "open": 0.722798695523273,
+    "closed": 0.722798695523273
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.22739401126593536,
+    "open": 0.2176104358138156,
+    "closed": 0.21642454788022533
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.04980729321079158,
+    "open": 0.059590868662911356,
+    "closed": 0.060776756596501634
+   }
+  },
+  "ngram5_kn": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 31,
+   "open_symbol_absent_from_grid_tie_set": 31,
+   "closed_differs_from_open": 3,
+   "grid_has_tie": 3,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 31,
+   "share_one_symbol": {
+    "grid_argmax": 0.7841683960865699,
+    "open": 0.7841683960865699,
+    "closed": 0.7841683960865699
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.17521494218796324,
+    "open": 0.16869255855321671,
+    "closed": 0.167803142603024
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.04061666172546694,
+    "open": 0.04713904536021346,
+    "closed": 0.04802846131040617
+   }
+  },
+  "ngram5_wiki_kn": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 16,
+   "open_symbol_absent_from_grid_tie_set": 16,
+   "closed_differs_from_open": 8,
+   "grid_has_tie": 8,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 16,
+   "share_one_symbol": {
+    "grid_argmax": 0.8049214349243996,
+    "open": 0.8049214349243996,
+    "closed": 0.8031426030240142
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.15890898310109694,
+    "open": 0.1556477912837237,
+    "closed": 0.15594426326712127
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.03616958197450341,
+    "open": 0.03943077379187667,
+    "closed": 0.04091313370886451
+   }
+  },
+  "openai/gpt-oss-20b": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 86,
+   "open_symbol_absent_from_grid_tie_set": 86,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 86,
+   "share_one_symbol": {
+    "grid_argmax": 0.6350429884375927,
+    "open": 0.6350429884375927,
+    "closed": 0.6350429884375927
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.3062555588496887,
+    "open": 0.28520604802846133,
+    "closed": 0.28520604802846133
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.05870145271271865,
+    "open": 0.07975096353394605,
+    "closed": 0.07975096353394605
+   }
+  },
+  "state-spaces/mamba-2.8b-hf": {
+   "n_selections": 3373,
+   "open_differs_from_grid_argmax": 84,
+   "open_symbol_absent_from_grid_tie_set": 84,
+   "closed_differs_from_open": 0,
+   "grid_has_tie": 0,
+   "walk_differs_from_open": 0,
+   "one_symbol_on_grid_gains_symbol": 0,
+   "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 84,
+   "share_one_symbol": {
+    "grid_argmax": 0.6365253483545805,
+    "open": 0.6365253483545805,
+    "closed": 0.6365253483545805
+   },
+   "share_two_symbols": {
+    "grid_argmax": 0.29825081529795433,
+    "open": 0.2777942484435221,
+    "closed": 0.2777942484435221
+   },
+   "share_three_or_more": {
+    "grid_argmax": 0.06522383634746516,
+    "open": 0.08568040320189742,
+    "closed": 0.08568040320189742
+   }
+  }
+ },
+ "totals": {
+  "open_symbol_absent_from_grid_tie_set": 1920,
+  "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 1920,
+  "one_symbol_on_grid_gains_symbol": 0,
+  "walk_differs_from_open": 0,
+  "closed_differs_from_open": 17,
+  "grid_has_tie": 17,
+  "open_differs_from_grid_argmax": 1920
+ },
+ "selection_prior_pairs": 80952
+}

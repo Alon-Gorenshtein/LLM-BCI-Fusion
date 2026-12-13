@@ -1,0 +1,83 @@
+{
+  "prior": "Qwen/Qwen2.5-1.5B",
+  "n_selections": 3373,
+  "seconds": 1508.6,
+  "n_language_model_calls": 3559,
+  "mean_fixed_net_gain": 0.011265935369107619,
+  "mean_adaptive_net_gain": 0.011265935369107619,
+  "diff_adaptive_minus_fixed": 0.0,
+  "n_adaptive_better": 0,
+  "n_fixed_better": 0,
+  "folds": [
+    {
+      "n_test_participants": 9,
+      "fixed_beta": 2.0,
+      "anchor": [
+        2.0,
+        2.0
+      ],
+      "fixed_train_net_gain": 0.012592592592592593,
+      "adaptive_train_net_gain": 0.012592592592592593
+    },
+    {
+      "n_test_participants": 9,
+      "fixed_beta": 2.0,
+      "anchor": [
+        2.0,
+        2.0
+      ],
+      "fixed_train_net_gain": 0.014068863383931877,
+      "adaptive_train_net_gain": 0.014068863383931877
+    },
+    {
+      "n_test_participants": 9,
+      "fixed_beta": 2.0,
+      "anchor": [
+        2.0,
+        2.0
+      ],
+      "fixed_train_net_gain": 0.011098779134295227,
+      "adaptive_train_net_gain": 0.011098779134295227
+    },
+    {
+      "n_test_participants": 10,
+      "fixed_beta": 2.0,
+      "anchor": [
+        2.0,
+        2.0
+      ],
+      "fixed_train_net_gain": 0.010033444816053512,
+      "adaptive_train_net_gain": 0.010033444816053512
+    },
+    {
+      "n_test_participants": 10,
+      "fixed_beta": 2.0,
+      "anchor": [
+        2.0,
+        2.0
+      ],
+      "fixed_train_net_gain": 0.008527994067482388,
+      "adaptive_train_net_gain": 0.008527994067482388
+    }
+  ],
+  "ci_participant": [
+    0.0,
+    0.0
+  ],
+  "ci_crossed": [
+    0.0,
+    0.0
+  ],
+  "fixed_policy_replay": {
+    "beta": 1.0,
+    "decoded_history_fused_correct": 0.7198339756892974,
+    "ground_truth_prefix_fused_correct": 0.7432552623777053,
+    "decoded_history_net_correct_gain": 0.0017788319003854136,
+    "ground_truth_prefix_net_correct_gain": 0.02520011858879336,
+    "decoded_minus_ground_truth": {
+      "point": -0.023421286688407945,
+      "lower": -0.033899503751827965,
+      "upper": -0.014640542302182424
+    }
+  }
+}

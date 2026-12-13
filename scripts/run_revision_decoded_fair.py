@@ -31,14 +31,14 @@ OUT = Path(__file__).resolve().parents[1] / "output" / "revision"
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--prior", required=True, choices=["gpt2", "ngram5_kn"])
+    parser.add_argument("--prior", required=True, choices=["gpt2", "ngram5_kn", "Qwen/Qwen2.5-1.5B"])
     parser.add_argument("--max-folds", type=int, default=None)
     parser.add_argument("--n-boot", type=int, default=2000)
     parser.add_argument("--out", default=None)
     args = parser.parse_args()
 
     working = build_working_frame(args.prior)
-    prior_object = CachedPrior(build_prior_object(args.prior))
+    prior_object = CachedPrior(build_prior_object(args.prior), log_every=250)
     start = time.time()
     result = decoded_history_fair_comparison(working, prior_object, max_folds=args.max_folds)
     elapsed = time.time() - start
@@ -60,7 +60,7 @@ def main() -> None:
             lo, hi = percentile_ci(boot)
             summary[f"ci_{scheme}"] = [float(lo[0]), float(hi[0])]
     if args.max_folds is None:
-        # Fixed policy at its tuned beta, decoded history versus ground-truth prefix (the earlier check),
+        # Fixed policy at its tuned beta, decoded history versus ground-truth prefix,
         # run with the same cached language model so it costs one extra pass over the contexts.
         key = list(KEY_COLUMNS)
         attribution = load_attribution(args.prior)
@@ -80,7 +80,7 @@ def main() -> None:
             "ground_truth_prefix_net_correct_gain": float(truth["net_correct_gain"].mean()),
             "decoded_minus_ground_truth": {"point": float(point), "lower": float(lower), "upper": float(upper)},
         }
-    out = Path(args.out) if args.out else OUT / f"decoded_fair_{args.prior}.json"
+    out = Path(args.out) if args.out else OUT / f"decoded_fair_{args.prior.replace('/', '_')}.json"
     out.write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))
 

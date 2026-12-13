@@ -1,8 +1,7 @@
-"""Decoded-history replay robustness check: re-score an ALREADY-FROZEN
-best-fixed-beta policy using the fusion arm's own decoded prefix within each phrase, instead of the
-archive's ground-truth prefix. No new tuning, no new holdout -- the beta is already established
-(gpt2=1.0, ngram5_kn=0.5, both from `fusion.route_a_policy.route_a_dev_wide_best_fixed_beta` on the
-full four-study population).
+"""Decoded-history replay: score a best-fixed-beta policy using the fusion arm's own decoded prefix
+within each phrase, instead of the archive's ground-truth prefix. The beta is the one tuned on the
+full four-study population (gpt2=1.0, ngram5_kn=0.5, from
+`fusion.route_a_policy.route_a_dev_wide_best_fixed_beta`).
 """
 from __future__ import annotations
 
@@ -17,19 +16,21 @@ if str(AUTHORSHIP_ROOT) not in sys.path:
     sys.path.insert(0, str(AUTHORSHIP_ROOT))
 from authorship.attribution import attribution_row, fuse  # noqa: E402
 
+TRANSFORMER_PRIORS = frozenset({"gpt2", "Qwen/Qwen2.5-1.5B"})   # scored on the CPU in 32-bit precision, as the stored shards
 _KEY = list(KEY_COLUMNS)
 _REQUIRED = set(_KEY) | {"p_neural", "target_code"}
 
 
 def build_prior_object(prior_model: str):
-    """The live, re-queryable prior object for one of this study's two primary priors."""
+    """The live, re-queryable prior object for one of the priors that can be queried on newly decoded contexts."""
     from authorship.priors import CharNgramKNPrior, TransformerPrior
 
-    if prior_model == "gpt2":
-        return TransformerPrior("gpt2")
+    if prior_model in TRANSFORMER_PRIORS:
+        return TransformerPrior(prior_model, device="cpu", dtype="float32")
     if prior_model == "ngram5_kn":
         return CharNgramKNPrior(order=5)
-    raise ValueError(f"decoded-history replay only supports gpt2 or ngram5_kn, got {prior_model!r}")
+    raise ValueError(
+        f"decoded-history replay supports {sorted(TRANSFORMER_PRIORS) + ['ngram5_kn']}, got {prior_model!r}")
 
 
 def replay_decoded_history(selections: pd.DataFrame, prior_object, beta) -> pd.DataFrame:

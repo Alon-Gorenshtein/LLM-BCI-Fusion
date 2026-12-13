@@ -1,0 +1,2000 @@
+{
+ "n_selections": 3373,
+ "n_boot": 2000,
+ "variants": {
+  "posterior_shape_only": {
+   "flags": {
+    "prior_entropy": false,
+    "flashes": false
+   },
+   "auroc_groupkfold": {
+    "EleutherAI/pythia-12b": 0.8677134590821431
+   },
+   "auroc_random_mean_by_prior": {
+    "EleutherAI/pythia-12b": {
+     "min": 0.8327535186135504,
+     "median": 0.8509514735673084,
+     "max": 0.8697370580405172,
+     "mean": 0.8500037192657678
+    }
+   },
+   "fair_comparison_groupkfold": {
+    "n_identical": 9,
+    "n_favour_adaptive": 1,
+    "n_favour_fixed": 0,
+    "n_cross_zero": 14,
+    "participant_counts": {
+     "favour_adaptive": 2,
+     "favour_fixed": 1,
+     "cross_zero": 12
+    },
+    "inside_margin_among_non_identical": {
+     "0.005": 8,
+     "0.010": 14,
+     "0.020": 15
+    },
+    "n_non_identical": 15,
+    "pooled_mean": 0.0002594129854728729,
+    "pooled_mean_ci_crossed": [
+     -0.0005386248433522166,
+     0.001181026841388624
+    ],
+    "simultaneous_multiplier": 3.8137662957546916,
+    "simultaneous_excludes_zero": [],
+    "priors": {
+     "EleutherAI/pythia-12b": {
+      "diff": 0.0017788319003854136,
+      "crossed": [
+       -0.0013362342675852358,
+       0.005583842097666952
+      ],
+      "participant": [
+       0.0,
+       0.003605138976023567
+      ],
+      "n_adaptive_better": 9,
+      "n_fixed_better": 3,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-1.5B": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.002695463228358049,
+       0.0
+      ],
+      "participant": [
+       -0.0015470656358373526,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 2,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-14B": {
+      "diff": -0.0008894159501927068,
+      "crossed": [
+       -0.003855252229206132,
+       0.0014659266769838266
+      ],
+      "participant": [
+       -0.00237741456166419,
+       0.0006150678595393546
+      ],
+      "n_adaptive_better": 2,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-32B": {
+      "diff": 0.0014823599169878447,
+      "crossed": [
+       -0.0015504176664802353,
+       0.005274310158589869
+      ],
+      "participant": [
+       -0.00032089138485785735,
+       0.0034447890418039646
+      ],
+      "n_adaptive_better": 7,
+      "n_fixed_better": 2,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-3B": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "Qwen/Qwen3.5-27B": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.0027472527472527475,
+       0.0013412106974413514
+      ],
+      "participant": [
+       -0.0017516742618765126,
+       0.0005761203015950142
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 3,
+      "identical": false
+     },
+     "Qwen/Qwen3.6-35B-A3B": {
+      "diff": -0.0008894159501927068,
+      "crossed": [
+       -0.004274731727388452,
+       0.0014021082816778445
+      ],
+      "participant": [
+       -0.0021529603380874107,
+       0.00030685910188343977
+      ],
+      "n_adaptive_better": 3,
+      "n_fixed_better": 6,
+      "identical": false
+     },
+     "allenai/OLMo-2-1124-7B-Instruct": {
+      "diff": 0.007708271568336793,
+      "crossed": [
+       0.0019804447501985184,
+       0.015078834709574943
+      ],
+      "participant": [
+       0.004220169075353811,
+       0.011824525678501436
+      ],
+      "n_adaptive_better": 37,
+      "n_fixed_better": 11,
+      "identical": false
+     },
+     "deepseek-ai/DeepSeek-V2-Lite": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "google/gemma-2-27b": {
+      "diff": -0.0020753038837829827,
+      "crossed": [
+       -0.00650418530812527,
+       0.001602741448692152
+      ],
+      "participant": [
+       -0.004375569150050046,
+       -0.0002876478974566661
+      ],
+      "n_adaptive_better": 5,
+      "n_fixed_better": 12,
+      "identical": false
+     },
+     "google/gemma-2-2b-it": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "google/gemma-2-9b": {
+      "diff": 0.0002964719833975689,
+      "crossed": [
+       -0.00647742042023021,
+       0.009063971912401483
+      ],
+      "participant": [
+       -0.004074980360056951,
+       0.004628609740912782
+      ],
+      "n_adaptive_better": 27,
+      "n_fixed_better": 26,
+      "identical": false
+     },
+     "google/gemma-4-12b-it": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "google/recurrentgemma-2b": {
+      "diff": 0.0023717758671805513,
+      "crossed": [
+       0.0,
+       0.007024031065753876
+      ],
+      "participant": [
+       0.000874222519754526,
+       0.004073379697192677
+      ],
+      "n_adaptive_better": 9,
+      "n_fixed_better": 1,
+      "identical": false
+     },
+     "gpt2": {
+      "diff": 0.0,
+      "crossed": [
+       -0.0019174334967748542,
+       0.0015792122924761553
+      ],
+      "participant": [
+       -0.0008760087334375065,
+       0.0008988703853171386
+      ],
+      "n_adaptive_better": 2,
+      "n_fixed_better": 2,
+      "identical": false
+     },
+     "gpt2-large": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "meta-llama/Llama-3.1-8B-Instruct": {
+      "diff": -0.0008894159501927068,
+      "crossed": [
+       -0.00633210370597257,
+       0.0042912438947311955
+      ],
+      "participant": [
+       -0.0040584690174507495,
+       0.002882758316600922
+      ],
+      "n_adaptive_better": 9,
+      "n_fixed_better": 12,
+      "identical": false
+     },
+     "mistralai/Mistral-7B-v0.3": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.003127526387216253,
+       0.0009400875606738351
+      ],
+      "participant": [
+       -0.0021470623229526255,
+       0.0006271607663262162
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 3,
+      "identical": false
+     },
+     "mistralai/Mixtral-8x7B-v0.1": {
+      "diff": -0.0008894159501927068,
+      "crossed": [
+       -0.0032767966385298833,
+       0.0011505360768365163
+      ],
+      "participant": [
+       -0.0020314144766525274,
+       0.0
+      ],
+      "n_adaptive_better": 2,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "ngram5": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "ngram5_kn": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "ngram5_wiki_kn": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "openai/gpt-oss-20b": {
+      "diff": 0.0,
+      "crossed": [
+       -0.0033037923588366946,
+       0.0029790198858858164
+      ],
+      "participant": [
+       -0.0011930328550342217,
+       0.0012084592145015106
+      ],
+      "n_adaptive_better": 5,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "state-spaces/mamba-2.8b-hf": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     }
+    }
+   },
+   "fair_comparison_random_assignments": {
+    "n_identical": {
+     "min": 7.0,
+     "median": 9.0,
+     "max": 12.0,
+     "mean": 9.466666666666667
+    },
+    "n_favour_adaptive": {
+     "min": 0.0,
+     "median": 1.0,
+     "max": 2.0,
+     "mean": 0.6
+    },
+    "n_favour_fixed": {
+     "min": 0.0,
+     "median": 0.0,
+     "max": 1.0,
+     "mean": 0.03333333333333333
+    },
+    "pooled_mean": {
+     "min": -0.00025941298547287273,
+     "median": 0.0002532364858187568,
+     "max": 0.0008029449550350825,
+     "mean": 0.00025900121882926506
+    },
+    "pooled_mean_ci_lower": {
+     "min": -0.0012978953414381693,
+     "median": -0.0005524958699539989,
+     "max": -3.6055464697340306e-05,
+     "mean": -0.0005608222159940239
+    },
+    "pooled_mean_ci_upper": {
+     "min": 0.0007502766218964246,
+     "median": 0.0012242849398627449,
+     "max": 0.0018593250442928571,
+     "mean": 0.0012109958933506952
+    }
+   },
+   "seconds": 342
+  },
+  "plus_prior_entropy": {
+   "flags": {
+    "prior_entropy": true,
+    "flashes": false
+   },
+   "auroc_groupkfold": {
+    "EleutherAI/pythia-12b": 0.8624030856302332,
+    "Qwen/Qwen2.5-1.5B": 0.8634871720063457,
+    "Qwen/Qwen2.5-14B": 0.863979504385405,
+    "Qwen/Qwen2.5-32B": 0.8625424495576389,
+    "Qwen/Qwen2.5-3B": 0.8638219059254417,
+    "Qwen/Qwen3.5-27B": 0.8649324757893165,
+    "Qwen/Qwen3.6-35B-A3B": 0.8632514255497061,
+    "allenai/OLMo-2-1124-7B-Instruct": 0.864842605593139,
+    "deepseek-ai/DeepSeek-V2-Lite": 0.8655372544524821,
+    "google/gemma-2-27b": 0.8662236543566206,
+    "google/gemma-2-2b-it": 0.8646389866462441,
+    "google/gemma-2-9b": 0.8651330556474518,
+    "google/gemma-4-12b-it": 0.8673924010624654,
+    "google/recurrentgemma-2b": 0.866307880530816,
+    "gpt2": 0.8658046942633291,
+    "gpt2-large": 0.8631758824862525,
+    "meta-llama/Llama-3.1-8B-Instruct": 0.8628828274987171,
+    "mistralai/Mistral-7B-v0.3": 0.8644188697889397,
+    "mistralai/Mixtral-8x7B-v0.1": 0.8644879005193369,
+    "ngram5": 0.8630074301378619,
+    "ngram5_kn": 0.8654434768564708,
+    "ngram5_wiki_kn": 0.8654387011455628,
+    "openai/gpt-oss-20b": 0.8656644620248493,
+    "state-spaces/mamba-2.8b-hf": 0.8626488176642257
+   },
+   "auroc_random_mean_by_prior": {
+    "EleutherAI/pythia-12b": {
+     "min": 0.8283841772882817,
+     "median": 0.8475165434967409,
+     "max": 0.8658402950173705,
+     "mean": 0.8468018366515841
+    },
+    "Qwen/Qwen2.5-1.5B": {
+     "min": 0.8312376645558025,
+     "median": 0.8475855742271381,
+     "max": 0.8663243784412253,
+     "mean": 0.8471418021449021
+    },
+    "Qwen/Qwen2.5-14B": {
+     "min": 0.8321035877745275,
+     "median": 0.8480381813745539,
+     "max": 0.8666421802943748,
+     "mean": 0.8474052549607336
+    },
+    "Qwen/Qwen2.5-32B": {
+     "min": 0.8324943277579081,
+     "median": 0.8478783035980206,
+     "max": 0.8666005013628142,
+     "mean": 0.8475161455208319
+    },
+    "Qwen/Qwen2.5-3B": {
+     "min": 0.8307787621530989,
+     "median": 0.8481104682714791,
+     "max": 0.8670142515896605,
+     "mean": 0.8470347466253813
+    },
+    "Qwen/Qwen3.5-27B": {
+     "min": 0.8314556106354214,
+     "median": 0.8479192227573913,
+     "max": 0.8680128093249664,
+     "mean": 0.847350066556044
+    },
+    "Qwen/Qwen3.6-35B-A3B": {
+     "min": 0.829975791487252,
+     "median": 0.8477134330328109,
+     "max": 0.8665440611429926,
+     "mean": 0.8471963393162861
+    },
+    "allenai/OLMo-2-1124-7B-Instruct": {
+     "min": 0.8306515545807316,
+     "median": 0.8493577971295373,
+     "max": 0.8657736521424274,
+     "mean": 0.8477923118579744
+    },
+    "deepseek-ai/DeepSeek-V2-Lite": {
+     "min": 0.8316242800615807,
+     "median": 0.8486490382152387,
+     "max": 0.8680397269682658,
+     "mean": 0.8477835636239022
+    },
+    "google/gemma-2-27b": {
+     "min": 0.8313429472735467,
+     "median": 0.8489034533599731,
+     "max": 0.8680102043917437,
+     "mean": 0.8478358938379725
+    },
+    "google/gemma-2-2b-it": {
+     "min": 0.8303426529160924,
+     "median": 0.8487925266202467,
+     "max": 0.8673429073312372,
+     "mean": 0.8474732147741391
+    },
+    "google/gemma-2-9b": {
+     "min": 0.8303176889727099,
+     "median": 0.8487688651434754,
+     "max": 0.8669226447713347,
+     "mean": 0.8473455006869787
+    },
+    "google/gemma-4-12b-it": {
+     "min": 0.8338091678019833,
+     "median": 0.8511204686101205,
+     "max": 0.8701649183223188,
+     "mean": 0.8503287063930561
+    },
+    "google/recurrentgemma-2b": {
+     "min": 0.8319229790710981,
+     "median": 0.8483881107374478,
+     "max": 0.8680332146352095,
+     "mean": 0.847954628141441
+    },
+    "gpt2": {
+     "min": 0.8303074863175882,
+     "median": 0.8491235702172775,
+     "max": 0.8668549165075486,
+     "mean": 0.8476673546584744
+    },
+    "gpt2-large": {
+     "min": 0.8292998113160036,
+     "median": 0.847396282412967,
+     "max": 0.8651430412248047,
+     "mean": 0.8459366876769002
+    },
+    "meta-llama/Llama-3.1-8B-Instruct": {
+     "min": 0.8295368602392544,
+     "median": 0.8474868038424502,
+     "max": 0.8656488324255142,
+     "mean": 0.8465636227443089
+    },
+    "mistralai/Mistral-7B-v0.3": {
+     "min": 0.8320864386308124,
+     "median": 0.8486766070918439,
+     "max": 0.8682268480047515,
+     "mean": 0.8480544622071946
+    },
+    "mistralai/Mixtral-8x7B-v0.1": {
+     "min": 0.8317621244446066,
+     "median": 0.8480051855537349,
+     "max": 0.8677075979823924,
+     "mean": 0.8476911608537581
+    },
+    "ngram5": {
+     "min": 0.8321096659520467,
+     "median": 0.8470446164279246,
+     "max": 0.8639447719424379,
+     "mean": 0.846548492423841
+    },
+    "ngram5_kn": {
+     "min": 0.8310134232208957,
+     "median": 0.8480839847837167,
+     "max": 0.867511359679628,
+     "mean": 0.8471948704233856
+    },
+    "ngram5_wiki_kn": {
+     "min": 0.8310494581304743,
+     "median": 0.8483286314288667,
+     "max": 0.8686002217666483,
+     "mean": 0.8473427003837647
+    },
+    "openai/gpt-oss-20b": {
+     "min": 0.8303465603159264,
+     "median": 0.8485669828187288,
+     "max": 0.8680162825692629,
+     "mean": 0.8474202839782425
+    },
+    "state-spaces/mamba-2.8b-hf": {
+     "min": 0.8288712998008962,
+     "median": 0.847299031572659,
+     "max": 0.86507813497201,
+     "mean": 0.8466838187047518
+    }
+   },
+   "fair_comparison_groupkfold": {
+    "n_identical": 9,
+    "n_favour_adaptive": 1,
+    "n_favour_fixed": 0,
+    "n_cross_zero": 14,
+    "participant_counts": {
+     "favour_adaptive": 3,
+     "favour_fixed": 1,
+     "cross_zero": 11
+    },
+    "inside_margin_among_non_identical": {
+     "0.005": 8,
+     "0.010": 14,
+     "0.020": 15
+    },
+    "n_non_identical": 15,
+    "pooled_mean": 0.00028411898408933696,
+    "pooled_mean_ci_crossed": [
+     -0.00039465550020259917,
+     0.0010591619383117812
+    ],
+    "simultaneous_multiplier": 3.671502330879812,
+    "simultaneous_excludes_zero": [],
+    "priors": {
+     "EleutherAI/pythia-12b": {
+      "diff": 0.0020753038837829827,
+      "crossed": [
+       -0.0006703837571974897,
+       0.005884524403540857
+      ],
+      "participant": [
+       0.000344792061386889,
+       0.0037889808927469254
+      ],
+      "n_adaptive_better": 9,
+      "n_fixed_better": 2,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-1.5B": {
+      "diff": -0.0011858879335902757,
+      "crossed": [
+       -0.004339078751388301,
+       0.0006556421120066166
+      ],
+      "participant": [
+       -0.0028778476737994414,
+       0.0002976234791117162
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-14B": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.004007459927232265,
+       0.0020067106313040027
+      ],
+      "participant": [
+       -0.002145390461409443,
+       0.0011481303622650893
+      ],
+      "n_adaptive_better": 3,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-32B": {
+      "diff": 0.0014823599169878447,
+      "crossed": [
+       -0.0015504176664802353,
+       0.005274310158589869
+      ],
+      "participant": [
+       -0.00032089138485785735,
+       0.0034447890418039646
+      ],
+      "n_adaptive_better": 7,
+      "n_fixed_better": 2,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-3B": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "Qwen/Qwen3.5-27B": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.0027472527472527475,
+       0.0013412106974413514
+      ],
+      "participant": [
+       -0.0017516742618765126,
+       0.0005761203015950142
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 3,
+      "identical": false
+     },
+     "Qwen/Qwen3.6-35B-A3B": {
+      "diff": -0.0011858879335902757,
+      "crossed": [
+       -0.004207475058907394,
+       0.00047054373693409624
+      ],
+      "participant": [
+       -0.0023346254946034015,
+       -0.00028554907574530636
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "allenai/OLMo-2-1124-7B-Instruct": {
+      "diff": 0.007708271568336793,
+      "crossed": [
+       0.0019804447501985184,
+       0.015078834709574943
+      ],
+      "participant": [
+       0.004220169075353811,
+       0.011824525678501436
+      ],
+      "n_adaptive_better": 37,
+      "n_fixed_better": 11,
+      "identical": false
+     },
+     "deepseek-ai/DeepSeek-V2-Lite": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "google/gemma-2-27b": {
+      "diff": -0.0008894159501927068,
+      "crossed": [
+       -0.0038582149750799447,
+       0.0011744499326448133
+      ],
+      "participant": [
+       -0.002477797602264305,
+       0.0
+      ],
+      "n_adaptive_better": 2,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "google/gemma-2-2b-it": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "google/gemma-2-9b": {
+      "diff": 0.0,
+      "crossed": [
+       -0.005324917312050668,
+       0.006977772400498101
+      ],
+      "participant": [
+       -0.003654614158933039,
+       0.003967351960549109
+      ],
+      "n_adaptive_better": 16,
+      "n_fixed_better": 16,
+      "identical": false
+     },
+     "google/gemma-4-12b-it": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "google/recurrentgemma-2b": {
+      "diff": 0.0023717758671805513,
+      "crossed": [
+       0.0,
+       0.007024031065753876
+      ],
+      "participant": [
+       0.000874222519754526,
+       0.004073379697192677
+      ],
+      "n_adaptive_better": 9,
+      "n_fixed_better": 1,
+      "identical": false
+     },
+     "gpt2": {
+      "diff": 0.0002964719833975689,
+      "crossed": [
+       -0.0025802171410437853,
+       0.0030169340463458093
+      ],
+      "participant": [
+       -0.0009202807384580588,
+       0.0016695421910657934
+      ],
+      "n_adaptive_better": 5,
+      "n_fixed_better": 4,
+      "identical": false
+     },
+     "gpt2-large": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "meta-llama/Llama-3.1-8B-Instruct": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.005607194195108971,
+       0.004465583631149743
+      ],
+      "participant": [
+       -0.003850445908472105,
+       0.0031968381419797223
+      ],
+      "n_adaptive_better": 9,
+      "n_fixed_better": 11,
+      "identical": false
+     },
+     "mistralai/Mistral-7B-v0.3": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.003127526387216253,
+       0.0009400875606738351
+      ],
+      "participant": [
+       -0.0021470623229526255,
+       0.0006271607663262162
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 3,
+      "identical": false
+     },
+     "mistralai/Mixtral-8x7B-v0.1": {
+      "diff": -0.0014823599169878447,
+      "crossed": [
+       -0.005652088304107113,
+       0.001687861534071744
+      ],
+      "participant": [
+       -0.0033812484438118526,
+       0.0
+      ],
+      "n_adaptive_better": 5,
+      "n_fixed_better": 10,
+      "identical": false
+     },
+     "ngram5": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "ngram5_kn": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "ngram5_wiki_kn": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "openai/gpt-oss-20b": {
+      "diff": 0.0,
+      "crossed": [
+       -0.0033037923588366946,
+       0.0029790198858858164
+      ],
+      "participant": [
+       -0.0011930328550342217,
+       0.0012084592145015106
+      ],
+      "n_adaptive_better": 5,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "state-spaces/mamba-2.8b-hf": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     }
+    }
+   },
+   "fair_comparison_random_assignments": {
+    "n_identical": {
+     "min": 6.0,
+     "median": 9.0,
+     "max": 12.0,
+     "mean": 9.066666666666666
+    },
+    "n_favour_adaptive": {
+     "min": 0.0,
+     "median": 1.0,
+     "max": 2.0,
+     "mean": 0.6333333333333333
+    },
+    "n_favour_fixed": {
+     "min": 0.0,
+     "median": 0.0,
+     "max": 1.0,
+     "mean": 0.03333333333333333
+    },
+    "pooled_mean": {
+     "min": -0.00019764798893171266,
+     "median": 0.00025323648581875675,
+     "max": 0.0008894159501927068,
+     "mean": 0.0002585894521856573
+    },
+    "pooled_mean_ci_lower": {
+     "min": -0.001099528234904552,
+     "median": -0.0005926289824651403,
+     "max": 5.601618282547196e-05,
+     "mean": -0.0005646061039773579
+    },
+    "pooled_mean_ci_upper": {
+     "min": 0.0007464579705815674,
+     "median": 0.0012091478047730883,
+     "max": 0.0020112461689428957,
+     "mean": 0.0012219903866451819
+    }
+   },
+   "seconds": 534
+  },
+  "plus_flashes": {
+   "flags": {
+    "prior_entropy": false,
+    "flashes": true
+   },
+   "auroc_groupkfold": {
+    "EleutherAI/pythia-12b": 0.8545694001967592
+   },
+   "auroc_random_mean_by_prior": {
+    "EleutherAI/pythia-12b": {
+     "min": 0.8297370059418527,
+     "median": 0.8442308543920477,
+     "max": 0.8584494482317279,
+     "mean": 0.8444853418960382
+    }
+   },
+   "fair_comparison_groupkfold": {
+    "n_identical": 8,
+    "n_favour_adaptive": 1,
+    "n_favour_fixed": 0,
+    "n_cross_zero": 15,
+    "participant_counts": {
+     "favour_adaptive": 1,
+     "favour_fixed": 1,
+     "cross_zero": 14
+    },
+    "inside_margin_among_non_identical": {
+     "0.005": 9,
+     "0.010": 14,
+     "0.020": 16
+    },
+    "n_non_identical": 16,
+    "pooled_mean": 0.00014823599169878446,
+    "pooled_mean_ci_crossed": [
+     -0.0006951620115584521,
+     0.00106928308043722
+    ],
+    "simultaneous_multiplier": 3.783519936169071,
+    "simultaneous_excludes_zero": [],
+    "priors": {
+     "EleutherAI/pythia-12b": {
+      "diff": 0.0011858879335902757,
+      "crossed": [
+       -0.0013288255528884133,
+       0.004908869353470931
+      ],
+      "participant": [
+       -0.000575321053882032,
+       0.0029879475360173606
+      ],
+      "n_adaptive_better": 6,
+      "n_fixed_better": 2,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-1.5B": {
+      "diff": -0.0011858879335902757,
+      "crossed": [
+       -0.004339078751388301,
+       0.0006556421120066166
+      ],
+      "participant": [
+       -0.0028778476737994414,
+       0.0002976234791117162
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-14B": {
+      "diff": -0.0002964719833975689,
+      "crossed": [
+       -0.001696461027158955,
+       0.0
+      ],
+      "participant": [
+       -0.0009066526137169375,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 1,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-32B": {
+      "diff": 0.0005929439667951378,
+      "crossed": [
+       -0.003450955561662246,
+       0.004638940488793805
+      ],
+      "participant": [
+       -0.0017485466279100771,
+       0.002950839026844988
+      ],
+      "n_adaptive_better": 7,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-3B": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "Qwen/Qwen3.5-27B": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.003087646185448929,
+       0.002175427990281936
+      ],
+      "participant": [
+       -0.0020113705815141994,
+       0.0008523030356911934
+      ],
+      "n_adaptive_better": 2,
+      "n_fixed_better": 4,
+      "identical": false
+     },
+     "Qwen/Qwen3.6-35B-A3B": {
+      "diff": -0.0017788319003854136,
+      "crossed": [
+       -0.005185763888888887,
+       0.00032691932494390724
+      ],
+      "participant": [
+       -0.0033296520014424805,
+       -0.0005532407544022214
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 7,
+      "identical": false
+     },
+     "allenai/OLMo-2-1124-7B-Instruct": {
+      "diff": 0.007411799584939223,
+      "crossed": [
+       0.0017710689126818056,
+       0.014889139642337635
+      ],
+      "participant": [
+       0.004148750109809623,
+       0.01113955438451973
+      ],
+      "n_adaptive_better": 36,
+      "n_fixed_better": 11,
+      "identical": false
+     },
+     "deepseek-ai/DeepSeek-V2-Lite": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.0033470865922738133,
+       0.0023721236176183318
+      ],
+      "participant": [
+       -0.0025033998503716233,
+       0.0012480791548963644
+      ],
+      "n_adaptive_better": 2,
+      "n_fixed_better": 4,
+      "identical": false
+     },
+     "google/gemma-2-27b": {
+      "diff": -0.0011858879335902757,
+      "crossed": [
+       -0.0054038252326011615,
+       0.0025005176449405804
+      ],
+      "participant": [
+       -0.003298413182022686,
+       0.0005327810471692992
+      ],
+      "n_adaptive_better": 6,
+      "n_fixed_better": 10,
+      "identical": false
+     },
+     "google/gemma-2-2b-it": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "google/gemma-2-9b": {
+      "diff": 0.0017788319003854136,
+      "crossed": [
+       -0.005525964667684612,
+       0.011114824147136377
+      ],
+      "participant": [
+       -0.0025405092195622497,
+       0.006223946474935081
+      ],
+      "n_adaptive_better": 36,
+      "n_fixed_better": 30,
+      "identical": false
+     },
+     "google/gemma-4-12b-it": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "google/recurrentgemma-2b": {
+      "diff": 0.0020753038837829827,
+      "crossed": [
+       -0.0010070948131073708,
+       0.007160088630451888
+      ],
+      "participant": [
+       0.0,
+       0.004223836010686289
+      ],
+      "n_adaptive_better": 10,
+      "n_fixed_better": 3,
+      "identical": false
+     },
+     "gpt2": {
+      "diff": 0.0005929439667951378,
+      "crossed": [
+       -0.002426620151894819,
+       0.0036461515051836087
+      ],
+      "participant": [
+       -0.0006672290540575362,
+       0.002013694535771539
+      ],
+      "n_adaptive_better": 6,
+      "n_fixed_better": 4,
+      "identical": false
+     },
+     "gpt2-large": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "meta-llama/Llama-3.1-8B-Instruct": {
+      "diff": -0.0017788319003854136,
+      "crossed": [
+       -0.00630353939910453,
+       0.0014684503567078022
+      ],
+      "participant": [
+       -0.0043567154321454285,
+       0.0006088744815085919
+      ],
+      "n_adaptive_better": 4,
+      "n_fixed_better": 10,
+      "identical": false
+     },
+     "mistralai/Mistral-7B-v0.3": {
+      "diff": -0.0008894159501927068,
+      "crossed": [
+       -0.004008886986014908,
+       0.0008313114899768704
+      ],
+      "participant": [
+       -0.0024745839651328346,
+       0.0003672661056132728
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 4,
+      "identical": false
+     },
+     "mistralai/Mixtral-8x7B-v0.1": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "ngram5": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "ngram5_kn": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "ngram5_wiki_kn": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "openai/gpt-oss-20b": {
+      "diff": 0.0,
+      "crossed": [
+       -0.0033037923588366946,
+       0.0029790198858858164
+      ],
+      "participant": [
+       -0.0011930328550342217,
+       0.0012084592145015106
+      ],
+      "n_adaptive_better": 5,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "state-spaces/mamba-2.8b-hf": {
+      "diff": -0.0017788319003854136,
+      "crossed": [
+       -0.006868215151865111,
+       0.0023810091243361025
+      ],
+      "participant": [
+       -0.005061119099221267,
+       0.0008785288749671783
+      ],
+      "n_adaptive_better": 6,
+      "n_fixed_better": 12,
+      "identical": false
+     }
+    }
+   },
+   "fair_comparison_random_assignments": {
+    "n_identical": {
+     "min": 6.0,
+     "median": 8.0,
+     "max": 11.0,
+     "mean": 8.066666666666666
+    },
+    "n_favour_adaptive": {
+     "min": 0.0,
+     "median": 1.0,
+     "max": 2.0,
+     "mean": 0.8
+    },
+    "n_favour_fixed": {
+     "min": 0.0,
+     "median": 0.0,
+     "max": 1.0,
+     "mean": 0.03333333333333333
+    },
+    "pooled_mean": {
+     "min": -0.00013588299239055245,
+     "median": 0.0002470599861646408,
+     "max": 0.0007905919557268506,
+     "mean": 0.00021864808775570705
+    },
+    "pooled_mean_ci_lower": {
+     "min": -0.00112530242167014,
+     "median": -0.0007130328160297311,
+     "max": -0.00012436204353240168,
+     "mean": -0.0006783744777137144
+    },
+    "pooled_mean_ci_upper": {
+     "min": 0.0007445893892431321,
+     "median": 0.0013131030230410278,
+     "max": 0.0019203352630880572,
+     "mean": 0.0012896942556897887
+    }
+   },
+   "seconds": 547
+  },
+  "plus_both": {
+   "flags": {
+    "prior_entropy": true,
+    "flashes": true
+   },
+   "auroc_groupkfold": {
+    "EleutherAI/pythia-12b": 0.8526272054015896,
+    "Qwen/Qwen2.5-1.5B": 0.8534260515898342,
+    "Qwen/Qwen2.5-14B": 0.8539340135682287,
+    "Qwen/Qwen2.5-32B": 0.8539457357677303,
+    "Qwen/Qwen2.5-3B": 0.8535684546059995,
+    "Qwen/Qwen3.5-27B": 0.8544437121687719,
+    "Qwen/Qwen3.6-35B-A3B": 0.8533222884164697,
+    "allenai/OLMo-2-1124-7B-Instruct": 0.8537716393973573,
+    "deepseek-ai/DeepSeek-V2-Lite": 0.8546108620505515,
+    "google/gemma-2-27b": 0.8550866965192013,
+    "google/gemma-2-2b-it": 0.8534803210319704,
+    "google/gemma-2-9b": 0.8533348789270453,
+    "google/gemma-4-12b-it": 0.8556194053632101,
+    "google/recurrentgemma-2b": 0.8563131859114791,
+    "gpt2": 0.8541011634500084,
+    "gpt2-large": 0.8538371968834579,
+    "meta-llama/Llama-3.1-8B-Instruct": 0.8530335749843053,
+    "mistralai/Mistral-7B-v0.3": 0.8549021804159386,
+    "mistralai/Mixtral-8x7B-v0.1": 0.8549425568808875,
+    "ngram5": 0.853896676192039,
+    "ngram5_kn": 0.8546764195366519,
+    "ngram5_wiki_kn": 0.8546360430717025,
+    "openai/gpt-oss-20b": 0.8540260545420919,
+    "state-spaces/mamba-2.8b-hf": 0.8528342975927812
+   },
+   "auroc_random_mean_by_prior": {
+    "EleutherAI/pythia-12b": {
+     "min": 0.82713294103039,
+     "median": 0.8430244446933602,
+     "max": 0.8560170918351842,
+     "mean": 0.8427484447825068
+    },
+    "Qwen/Qwen2.5-1.5B": {
+     "min": 0.8286524854102031,
+     "median": 0.8431429691549857,
+     "max": 0.8565254879691159,
+     "mean": 0.8433346126449824
+    },
+    "Qwen/Qwen2.5-14B": {
+     "min": 0.8289728921965753,
+     "median": 0.8435148233725028,
+     "max": 0.8576399652328246,
+     "mean": 0.8437558231111412
+    },
+    "Qwen/Qwen2.5-32B": {
+     "min": 0.8309096600475313,
+     "median": 0.844100282114268,
+     "max": 0.8584322990880129,
+     "mean": 0.8445312104285319
+    },
+    "Qwen/Qwen2.5-3B": {
+     "min": 0.8283737575553918,
+     "median": 0.8432699596495844,
+     "max": 0.8574584882183213,
+     "mean": 0.8430678747189208
+    },
+    "Qwen/Qwen3.5-27B": {
+     "min": 0.8284536421742161,
+     "median": 0.8436350844562767,
+     "max": 0.8579226004874698,
+     "mean": 0.8434658650997704
+    },
+    "Qwen/Qwen3.6-35B-A3B": {
+     "min": 0.827963046417305,
+     "median": 0.8427452826830117,
+     "max": 0.8571545793423585,
+     "mean": 0.8431747348684494
+    },
+    "allenai/OLMo-2-1124-7B-Instruct": {
+     "min": 0.8284493006188453,
+     "median": 0.8436106632073154,
+     "max": 0.8572194855951534,
+     "mean": 0.8434670156119437
+    },
+    "deepseek-ai/DeepSeek-V2-Lite": {
+     "min": 0.8282413401165793,
+     "median": 0.8440625105825412,
+     "max": 0.8584338186323927,
+     "mean": 0.843909188554618
+    },
+    "google/gemma-2-27b": {
+     "min": 0.8282574038714517,
+     "median": 0.8439713379197524,
+     "max": 0.8578839606446689,
+     "mean": 0.8439381105493137
+    },
+    "google/gemma-2-2b-it": {
+     "min": 0.8288387381356146,
+     "median": 0.8434668491856545,
+     "max": 0.856967458305873,
+     "mean": 0.8430337718014821
+    },
+    "google/gemma-2-9b": {
+     "min": 0.8266961805600779,
+     "median": 0.8432473835616557,
+     "max": 0.857016083726027,
+     "mean": 0.8428743788319654
+    },
+    "google/gemma-4-12b-it": {
+     "min": 0.8311080691279813,
+     "median": 0.845723372589677,
+     "max": 0.8595472105072588,
+     "mean": 0.845704841384169
+    },
+    "google/recurrentgemma-2b": {
+     "min": 0.8282669552932678,
+     "median": 0.8449386364563878,
+     "max": 0.8596283975926944,
+     "mean": 0.8451357068905984
+    },
+    "gpt2": {
+     "min": 0.8281358403210668,
+     "median": 0.8438992681005955,
+     "max": 0.8572162294286252,
+     "mean": 0.8433793523730796
+    },
+    "gpt2-large": {
+     "min": 0.8277068946504222,
+     "median": 0.842855775267201,
+     "max": 0.8562958196899957,
+     "mean": 0.8423352517219331
+    },
+    "meta-llama/Llama-3.1-8B-Instruct": {
+     "min": 0.8278540733774956,
+     "median": 0.842985262156138,
+     "max": 0.8560461802561692,
+     "mean": 0.8425768520423982
+    },
+    "mistralai/Mistral-7B-v0.3": {
+     "min": 0.8289420671534419,
+     "median": 0.8442265128366768,
+     "max": 0.8586419962124271,
+     "mean": 0.8438118364113513
+    },
+    "mistralai/Mixtral-8x7B-v0.1": {
+     "min": 0.8281167374774348,
+     "median": 0.8440413455001081,
+     "max": 0.8584830952858522,
+     "mean": 0.8438157872267387
+    },
+    "ngram5": {
+     "min": 0.8284519055520678,
+     "median": 0.8437361341575342,
+     "max": 0.8565276587468014,
+     "mean": 0.8433542509471104
+    },
+    "ngram5_kn": {
+     "min": 0.8284349734861212,
+     "median": 0.8434332021315301,
+     "max": 0.858076508625368,
+     "mean": 0.8435159087613455
+    },
+    "ngram5_wiki_kn": {
+     "min": 0.8284870721505719,
+     "median": 0.8433001334594121,
+     "max": 0.8582514733068153,
+     "mean": 0.8434618781047548
+    },
+    "openai/gpt-oss-20b": {
+     "min": 0.828617752967236,
+     "median": 0.8433849023280289,
+     "max": 0.8578110225144379,
+     "mean": 0.843352152528681
+    },
+    "state-spaces/mamba-2.8b-hf": {
+     "min": 0.8283277370684603,
+     "median": 0.8434415596256191,
+     "max": 0.8562326500593491,
+     "mean": 0.8428802978191211
+    }
+   },
+   "fair_comparison_groupkfold": {
+    "n_identical": 7,
+    "n_favour_adaptive": 1,
+    "n_favour_fixed": 0,
+    "n_cross_zero": 16,
+    "participant_counts": {
+     "favour_adaptive": 1,
+     "favour_fixed": 3,
+     "cross_zero": 13
+    },
+    "inside_margin_among_non_identical": {
+     "0.005": 9,
+     "0.010": 15,
+     "0.020": 17
+    },
+    "n_non_identical": 17,
+    "pooled_mean": 3.7058997924696115e-05,
+    "pooled_mean_ci_crossed": [
+     -0.0008327819023796986,
+     0.0009802151810819493
+    ],
+    "simultaneous_multiplier": 3.7382543568434263,
+    "simultaneous_excludes_zero": [],
+    "priors": {
+     "EleutherAI/pythia-12b": {
+      "diff": 0.0011858879335902757,
+      "crossed": [
+       -0.0013288255528884133,
+       0.004908869353470931
+      ],
+      "participant": [
+       -0.000575321053882032,
+       0.0029879475360173606
+      ],
+      "n_adaptive_better": 6,
+      "n_fixed_better": 2,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-1.5B": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.002695463228358049,
+       0.0
+      ],
+      "participant": [
+       -0.0015470656358373526,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 2,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-14B": {
+      "diff": -0.0008894159501927068,
+      "crossed": [
+       -0.004079472197056252,
+       0.0024139599994043017
+      ],
+      "participant": [
+       -0.0024104086925952513,
+       0.0005759795967583151
+      ],
+      "n_adaptive_better": 4,
+      "n_fixed_better": 7,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-32B": {
+      "diff": 0.0005929439667951378,
+      "crossed": [
+       -0.003450955561662246,
+       0.004638940488793805
+      ],
+      "participant": [
+       -0.0017485466279100771,
+       0.002950839026844988
+      ],
+      "n_adaptive_better": 7,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "Qwen/Qwen2.5-3B": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "Qwen/Qwen3.5-27B": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.0027472527472527475,
+       0.0013412106974413514
+      ],
+      "participant": [
+       -0.0017516742618765126,
+       0.0005761203015950142
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 3,
+      "identical": false
+     },
+     "Qwen/Qwen3.6-35B-A3B": {
+      "diff": -0.0017788319003854136,
+      "crossed": [
+       -0.005185763888888887,
+       0.00032691932494390724
+      ],
+      "participant": [
+       -0.0033296520014424805,
+       -0.0005532407544022214
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 7,
+      "identical": false
+     },
+     "allenai/OLMo-2-1124-7B-Instruct": {
+      "diff": 0.007411799584939223,
+      "crossed": [
+       0.0017710689126818056,
+       0.014889139642337635
+      ],
+      "participant": [
+       0.004148750109809623,
+       0.01113955438451973
+      ],
+      "n_adaptive_better": 36,
+      "n_fixed_better": 11,
+      "identical": false
+     },
+     "deepseek-ai/DeepSeek-V2-Lite": {
+      "diff": -0.0005929439667951378,
+      "crossed": [
+       -0.0033470865922738133,
+       0.0023721236176183318
+      ],
+      "participant": [
+       -0.0025033998503716233,
+       0.0012480791548963644
+      ],
+      "n_adaptive_better": 2,
+      "n_fixed_better": 4,
+      "identical": false
+     },
+     "google/gemma-2-27b": {
+      "diff": -0.0014823599169878447,
+      "crossed": [
+       -0.005763716449550002,
+       0.0026815085863343205
+      ],
+      "participant": [
+       -0.0036913681626248667,
+       0.0002861291781582919
+      ],
+      "n_adaptive_better": 7,
+      "n_fixed_better": 12,
+      "identical": false
+     },
+     "google/gemma-2-2b-it": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "google/gemma-2-9b": {
+      "diff": 0.0017788319003854136,
+      "crossed": [
+       -0.005525964667684612,
+       0.011114824147136377
+      ],
+      "participant": [
+       -0.0025405092195622497,
+       0.006223946474935081
+      ],
+      "n_adaptive_better": 36,
+      "n_fixed_better": 30,
+      "identical": false
+     },
+     "google/gemma-4-12b-it": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "google/recurrentgemma-2b": {
+      "diff": 0.0020753038837829827,
+      "crossed": [
+       -0.0010070948131073708,
+       0.007160088630451888
+      ],
+      "participant": [
+       0.0,
+       0.004223836010686289
+      ],
+      "n_adaptive_better": 10,
+      "n_fixed_better": 3,
+      "identical": false
+     },
+     "gpt2": {
+      "diff": 0.0005929439667951378,
+      "crossed": [
+       -0.002426620151894819,
+       0.0036461515051836087
+      ],
+      "participant": [
+       -0.0006672290540575362,
+       0.002013694535771539
+      ],
+      "n_adaptive_better": 6,
+      "n_fixed_better": 4,
+      "identical": false
+     },
+     "gpt2-large": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "meta-llama/Llama-3.1-8B-Instruct": {
+      "diff": -0.0020753038837829827,
+      "crossed": [
+       -0.005507239838749764,
+       0.0
+      ],
+      "participant": [
+       -0.003852320830645408,
+       -0.0005834135720366759
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 7,
+      "identical": false
+     },
+     "mistralai/Mistral-7B-v0.3": {
+      "diff": -0.0008894159501927068,
+      "crossed": [
+       -0.004008886986014908,
+       0.0008313114899768704
+      ],
+      "participant": [
+       -0.0024745839651328346,
+       0.0003672661056132728
+      ],
+      "n_adaptive_better": 1,
+      "n_fixed_better": 4,
+      "identical": false
+     },
+     "mistralai/Mixtral-8x7B-v0.1": {
+      "diff": -0.0020753038837829827,
+      "crossed": [
+       -0.006232760846461758,
+       0.0008215498859260257
+      ],
+      "participant": [
+       -0.0038890599798264286,
+       -0.0005866737116703255
+      ],
+      "n_adaptive_better": 4,
+      "n_fixed_better": 11,
+      "identical": false
+     },
+     "ngram5": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "ngram5_kn": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "ngram5_wiki_kn": {
+      "diff": 0.0,
+      "crossed": [
+       0.0,
+       0.0
+      ],
+      "participant": [
+       0.0,
+       0.0
+      ],
+      "n_adaptive_better": 0,
+      "n_fixed_better": 0,
+      "identical": true
+     },
+     "openai/gpt-oss-20b": {
+      "diff": 0.0,
+      "crossed": [
+       -0.0033037923588366946,
+       0.0029790198858858164
+      ],
+      "participant": [
+       -0.0011930328550342217,
+       0.0012084592145015106
+      ],
+      "n_adaptive_better": 5,
+      "n_fixed_better": 5,
+      "identical": false
+     },
+     "state-spaces/mamba-2.8b-hf": {
+      "diff": -0.0017788319003854136,
+      "crossed": [
+       -0.006868215151865111,
+       0.0023810091243361025
+      ],
+      "participant": [
+       -0.005061119099221267,
+       0.0008785288749671783
+      ],
+      "n_adaptive_better": 6,
+      "n_fixed_better": 12,
+      "identical": false
+     }
+    }
+   },
+   "fair_comparison_random_assignments": {
+    "n_identical": {
+     "min": 6.0,
+     "median": 8.0,
+     "max": 10.0,
+     "mean": 8.133333333333333
+    },
+    "n_favour_adaptive": {
+     "min": 0.0,
+     "median": 1.0,
+     "max": 2.0,
+     "mean": 0.6333333333333333
+    },
+    "n_favour_fixed": {
+     "min": 0.0,
+     "median": 0.0,
+     "max": 1.0,
+     "mean": 0.06666666666666667
+    },
+    "pooled_mean": {
+     "min": -0.0001605889910070165,
+     "median": 0.00019764798893171263,
+     "max": 0.0007288269591856903,
+     "mean": 0.00018900088941595022
+    },
+    "pooled_mean_ci_lower": {
+     "min": -0.0011691220221766634,
+     "median": -0.0007249685972251019,
+     "max": -0.00022132197589697246,
+     "mean": -0.0007079869796057805
+    },
+    "pooled_mean_ci_upper": {
+     "min": 0.0007978866336500626,
+     "median": 0.0012332453603415994,
+     "max": 0.00190445044049716,
+     "mean": 0.001250695021562221
+    }
+   },
+   "seconds": 683
+  }
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "gpt2": {
+  "model": "gpt2",
+  "stored_prior": {
+   "fixed_net_gain": 0.019270678920841982,
+   "adaptive_net_gain": 0.019270678920841982,
+   "diff_adaptive_minus_fixed": 0.0,
+   "ci_crossed": [
+    -0.0019174334967748542,
+    0.0015792122924761553
+   ],
+   "ci_participant": [
+    -0.0008760087334375065,
+    0.0008988703853171386
+   ],
+   "n_adaptive_better": 2,
+   "n_fixed_better": 2,
+   "identical_on_every_selection": false,
+   "fixed_gain_by_beta": {
+    "0.25": -0.06700266824785057,
+    "0.5": 0.0005929439667951378,
+    "1.0": 0.019270678920841982,
+    "2.0": 0.016009487103468723,
+    "4.0": 0.010376519418914912
+   },
+   "fold_choices": [
+    {
+     "fold": 0,
+     "fixed_beta": 1.0,
+     "anchor": [
+      0.9,
+      1.1
+     ],
+     "n_test_participants": 9
+    },
+    {
+     "fold": 1,
+     "fixed_beta": 1.0,
+     "anchor": [
+      0.9,
+      1.1
+     ],
+     "n_test_participants": 9
+    },
+    {
+     "fold": 2,
+     "fixed_beta": 1.0,
+     "anchor": [
+      0.9,
+      1.1
+     ],
+     "n_test_participants": 9
+    },
+    {
+     "fold": 3,
+     "fixed_beta": 1.0,
+     "anchor": [
+      1.0,
+      1.0
+     ],
+     "n_test_participants": 10
+    },
+    {
+     "fold": 4,
+     "fixed_beta": 1.0,
+     "anchor": [
+      0.9,
+      1.1
+     ],
+     "n_test_participants": 10
+    }
+   ],
+   "n_decisions_changed_fixed": 0,
+   "n_decisions_changed_adaptive": 0,
+   "top_symbol_changed_selections": 0
+  },
+  "versions": {
+   "float32": {
+    "fixed_net_gain": 0.019270678920841982,
+    "adaptive_net_gain": 0.019270678920841982,
+    "diff_adaptive_minus_fixed": 0.0,
+    "ci_crossed": [
+     -0.0019174334967748542,
+     0.0015792122924761553
+    ],
+    "ci_participant": [
+     -0.0008760087334375065,
+     0.0008988703853171386
+    ],
+    "n_adaptive_better": 2,
+    "n_fixed_better": 2,
+    "identical_on_every_selection": false,
+    "fixed_gain_by_beta": {
+     "0.25": -0.06700266824785057,
+     "0.5": 0.0005929439667951378,
+     "1.0": 0.019270678920841982,
+     "2.0": 0.016009487103468723,
+     "4.0": 0.010376519418914912
+    },
+    "fold_choices": [
+     {
+      "fold": 0,
+      "fixed_beta": 1.0,
+      "anchor": [
+       0.9,
+       1.1
+      ],
+      "n_test_participants": 9
+     },
+     {
+      "fold": 1,
+      "fixed_beta": 1.0,
+      "anchor": [
+       0.9,
+       1.1
+      ],
+      "n_test_participants": 9
+     },
+     {
+      "fold": 2,
+      "fixed_beta": 1.0,
+      "anchor": [
+       0.9,
+       1.1
+      ],
+      "n_test_participants": 9
+     },
+     {
+      "fold": 3,
+      "fixed_beta": 1.0,
+      "anchor": [
+       1.0,
+       1.0
+      ],
+      "n_test_participants": 10
+     },
+     {
+      "fold": 4,
+      "fixed_beta": 1.0,
+      "anchor": [
+       0.9,
+       1.1
+      ],
+      "n_test_participants": 10
+     }
+    ],
+    "n_decisions_changed_fixed": 0,
+    "n_decisions_changed_adaptive": 0,
+    "top_symbol_changed_selections": 0,
+    "contexts_with_changed_top_symbol": 0,
+    "max_abs_difference_to_stored": 2.0891427993774414e-05,
+    "seconds": 184
+   },
+   "bfloat16": {
+    "fixed_net_gain": 0.01956715090423955,
+    "adaptive_net_gain": 0.01956715090423955,
+    "diff_adaptive_minus_fixed": 0.0,
+    "ci_crossed": [
+     -0.0030308231051938135,
+     0.003399895244612272
+    ],
+    "ci_participant": [
+     -0.001611915343148946,
+     0.0017371667379975325
+    ],
+    "n_adaptive_better": 5,
+    "n_fixed_better": 5,
+    "identical_on_every_selection": false,
+    "fixed_gain_by_beta": {
+     "0.25": -0.06700266824785057,
+     "0.5": 0.0014823599169878447,
+     "1.0": 0.01956715090423955,
+     "2.0": 0.016009487103468723,
+     "4.0": 0.010376519418914912
+    },
+    "fold_choices": [
+     {
+      "fold": 0,
+      "fixed_beta": 1.0,
+      "anchor": [
+       0.8,
+       1.25
+      ],
+      "n_test_participants": 9
+     },
+     {
+      "fold": 1,
+      "fixed_beta": 1.0,
+      "anchor": [
+       0.9,
+       1.1
+      ],
+      "n_test_participants": 9
+     },
+     {
+      "fold": 2,
+      "fixed_beta": 1.0,
+      "anchor": [
+       0.9,
+       1.1
+      ],
+      "n_test_participants": 9
+     },
+     {
+      "fold": 3,
+      "fixed_beta": 1.0,
+      "anchor": [
+       0.8,
+       1.25
+      ],
+      "n_test_participants": 10
+     },
+     {
+      "fold": 4,
+      "fixed_beta": 1.0,
+      "anchor": [
+       0.9,
+       1.1
+      ],
+      "n_test_participants": 10
+     }
+    ],
+    "n_decisions_changed_fixed": 7,
+    "n_decisions_changed_adaptive": 5,
+    "top_symbol_changed_selections": 81,
+    "contexts_with_changed_top_symbol": 15,
+    "max_abs_difference_to_stored": 0.08458417654037476,
+    "seconds": 807
+   },
+   "float16": {
+    "fixed_net_gain": 0.01956715090423955,
+    "adaptive_net_gain": 0.01897420693744441,
+    "diff_adaptive_minus_fixed": -0.0005929439667951378,
+    "ci_crossed": [
+     -0.0025223533460303894,
+     0.0
+    ],
+    "ci_participant": [
+     -0.001448142461566973,
+     0.0
+    ],
+    "n_adaptive_better": 0,
+    "n_fixed_better": 2,
+    "identical_on_every_selection": false,
+    "fixed_gain_by_beta": {
+     "0.25": -0.06729914023124815,
+     "0.5": 0.0005929439667951378,
+     "1.0": 0.01956715090423955,
+     "2.0": 0.01630595908686629,
+     "4.0": 0.010376519418914912
+    },
+    "fold_choices": [
+     {
+      "fold": 0,
+      "fixed_beta": 1.0,
+      "anchor": [
+       1.0,
+       1.0
+      ],
+      "n_test_participants": 9
+     },
+     {
+      "fold": 1,
+      "fixed_beta": 1.0,
+      "anchor": [
+       1.0,
+       1.0
+      ],
+      "n_test_participants": 9
+     },
+     {
+      "fold": 2,
+      "fixed_beta": 1.0,
+      "anchor": [
+       0.9,
+       1.1
+      ],
+      "n_test_participants": 9
+     },
+     {
+      "fold": 3,
+      "fixed_beta": 1.0,
+      "anchor": [
+       1.0,
+       1.0
+      ],
+      "n_test_participants": 10
+     },
+     {
+      "fold": 4,
+      "fixed_beta": 1.0,
+      "anchor": [
+       1.0,
+       1.0
+      ],
+      "n_test_participants": 10
+     }
+    ],
+    "n_decisions_changed_fixed": 1,
+    "n_decisions_changed_adaptive": 1,
+    "top_symbol_changed_selections": 1,
+    "contexts_with_changed_top_symbol": 1,
+    "max_abs_difference_to_stored": 0.007465362548828125,
+    "seconds": 759
+   }
+  }
+ }
+}

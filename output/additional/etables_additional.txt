@@ -1,0 +1,143 @@
+Table eTable26. Fair comparison of a tuned fixed weight with a tuned adaptive weight (nested anchor selection) over 30 random assignments of the 47 participants to five folds, for each of 24 priors. Differences are adaptive minus fixed net correct gain in percentage points; positive values favour adaptive weighting. Intervals are 95% intervals from resampling participants and contexts together (2,000 resamples). Counts are over the 30 assignments.
+
+| Prior | Difference, GroupKFold assignment (points) | Arms identical on every selection | Difference over 30 random assignments, median (min to max) (points) | Crossed interval favours adaptive | Crossed interval favours fixed | Largest absolute interval limit (points) |
+|---|---|---|---|---|---|---|
+| EleutherAI/pythia-12b | +0.18 | 0 of 30 | +0.15 (+0.03 to +0.24) | 0 of 30 | 0 of 30 | 0.63 |
+| Qwen/Qwen2.5-1.5B | -0.06 | 15 of 30 | -0.03 (-0.24 to 0.00) | 0 of 30 | 0 of 30 | 0.67 |
+| Qwen/Qwen2.5-14B | -0.09 | 0 of 30 | -0.06 (-0.24 to +0.27) | 0 of 30 | 0 of 30 | 0.90 |
+| Qwen/Qwen2.5-32B | +0.15 | 0 of 30 | +0.12 (0.00 to +0.53) | 1 of 30 | 0 of 30 | 1.38 |
+| Qwen/Qwen2.5-3B | 0.00 | 20 of 30 | 0.00 (-0.15 to +0.21) | 0 of 30 | 0 of 30 | 0.87 |
+| Qwen/Qwen3.5-27B | -0.06 | 0 of 30 | -0.09 (-0.24 to -0.03) | 0 of 30 | 0 of 30 | 0.72 |
+| Qwen/Qwen3.6-35B-A3B | -0.09 | 0 of 30 | 0.00 (-0.12 to +0.06) | 0 of 30 | 0 of 30 | 0.47 |
+| allenai/OLMo-2-1124-7B-Instruct | +0.77 | 0 of 30 | +0.71 (+0.42 to +1.13) | 17 of 30 | 0 of 30 | 2.22 |
+| deepseek-ai/DeepSeek-V2-Lite | 0.00 | 28 of 30 | 0.00 (-0.15 to 0.00) | 0 of 30 | 0 of 30 | 0.42 |
+| google/gemma-2-27b | -0.21 | 7 of 30 | -0.09 (-0.33 to +0.09) | 0 of 30 | 0 of 30 | 0.95 |
+| google/gemma-2-2b-it | 0.00 | 29 of 30 | 0.00 (-0.15 to 0.00) | 0 of 30 | 0 of 30 | 0.73 |
+| google/gemma-2-9b | +0.03 | 0 of 30 | +0.22 (-0.24 to +0.56) | 0 of 30 | 0 of 30 | 1.70 |
+| google/gemma-4-12b-it | 0.00 | 29 of 30 | 0.00 (-0.42 to 0.00) | 0 of 30 | 0 of 30 | 0.99 |
+| google/recurrentgemma-2b | +0.24 | 0 of 30 | +0.21 (+0.12 to +0.24) | 0 of 30 | 0 of 30 | 0.77 |
+| gpt2 | 0.00 | 0 of 30 | +0.03 (-0.09 to +0.06) | 0 of 30 | 0 of 30 | 0.40 |
+| gpt2-large | 0.00 | 30 of 30 | 0.00 (0.00 to 0.00) | 0 of 30 | 0 of 30 | 0.00 |
+| meta-llama/Llama-3.1-8B-Instruct | -0.09 | 0 of 30 | -0.15 (-0.47 to -0.03) | 0 of 30 | 1 of 30 | 1.32 |
+| mistralai/Mistral-7B-v0.3 | -0.06 | 0 of 30 | -0.12 (-0.50 to -0.03) | 0 of 30 | 0 of 30 | 1.31 |
+| mistralai/Mixtral-8x7B-v0.1 | -0.09 | 11 of 30 | -0.03 (-0.18 to 0.00) | 0 of 30 | 0 of 30 | 0.55 |
+| ngram5 | 0.00 | 30 of 30 | 0.00 (0.00 to 0.00) | 0 of 30 | 0 of 30 | 0.00 |
+| ngram5_kn | 0.00 | 30 of 30 | 0.00 (0.00 to 0.00) | 0 of 30 | 0 of 30 | 0.00 |
+| ngram5_wiki_kn | 0.00 | 30 of 30 | 0.00 (0.00 to 0.00) | 0 of 30 | 0 of 30 | 0.00 |
+| openai/gpt-oss-20b | 0.00 | 7 of 30 | 0.00 (-0.30 to +0.12) | 0 of 30 | 0 of 30 | 1.01 |
+| state-spaces/mamba-2.8b-hf | 0.00 | 18 of 30 | 0.00 (-0.39 to 0.00) | 0 of 30 | 0 of 30 | 0.95 |
+
+Table eTable26b. Summary of the 30 random assignments of participants to folds in eTable 26: median (minimum to maximum) across the assignments, next to the value for the GroupKFold assignment used for the other analyses.
+
+| Quantity | 30 random assignments, median (min to max) | GroupKFold assignment |
+|---|---|---|
+| Priors with identical arms on every selection | 9 (7 to 12) | 9 |
+| Priors in which the arms differ | 15 (12 to 17) | 15 |
+| Crossed interval favours adaptive | 1 (0 to 2) | 1 |
+| Crossed interval favours fixed | 0 (0 to 1) | 0 |
+| Crossed interval includes zero (arms differ) | 14 (11 to 16) | 14 |
+| Participant-only interval favours adaptive | 2 (1 to 3) | 2 |
+| Participant-only interval favours fixed | 1 (0 to 5) | 1 |
+| Intervals excluding zero under the simultaneous band | 0 (0 to 0) | 0 |
+| Mean difference across priors (points) | +0.03 (-0.03 to +0.08) | +0.03 |
+| Lower limit of the interval of the mean (points) | -0.06 (-0.13 to 0.00) | -0.05 |
+| Upper limit of the interval of the mean (points) | +0.12 (+0.08 to +0.19) | +0.12 |
+| Intervals inside ±0.5 point (arms differ) | 6 (4 to 10) | 8 |
+| Intervals inside ±1 point (arms differ) | 12 (10 to 15) | 14 |
+| Intervals inside ±2 point (arms differ) | 14 (12 to 17) | 15 |
+| Out-of-fold AUROC of the three-feature estimator | 0.851 (0.833 to 0.870) | 0.868 |
+
+Table eTable27. Language-model prior entropy and the number of flashes as additional inputs of the reliability estimator. AUROC is the out-of-fold discrimination of whether the neural argmax is correct. The fair comparison (tuned fixed weight against tuned adaptive weight, nested anchor selection, crossed 95% intervals) was repeated for each estimator across all 24 priors; differences are adaptive minus fixed net correct gain in percentage points.
+
+| Estimator inputs | AUROC, GroupKFold (range over 24 priors where the input depends on the prior) | AUROC, mean over 30 random assignments | Priors with identical arms | Priors favouring adaptive | Priors favouring fixed | Mean difference across priors (points) | Mean difference, 30 random assignments, median (min to max) | Priors favouring adaptive; fixed, over 30 assignments (min to max) |
+|---|---|---|---|---|---|---|---|---|
+| Posterior shape only (three features) | 0.868 | 0.850 | 9 | 1 | 0 | +0.03 (-0.05 to +0.12) | +0.03 (-0.03 to +0.08) | 0 to 2; 0 to 1 |
+| Plus entropy of the language-model prior | 0.862 to 0.867 | 0.846 to 0.850 | 9 | 1 | 0 | +0.03 (-0.04 to +0.11) | +0.03 (-0.02 to +0.09) | 0 to 2; 0 to 1 |
+| Plus log number of flashes | 0.855 | 0.844 | 8 | 1 | 0 | +0.01 (-0.07 to +0.11) | +0.02 (-0.01 to +0.08) | 0 to 2; 0 to 1 |
+| Plus both | 0.853 to 0.856 | 0.842 to 0.846 | 7 | 1 | 0 | 0.00 (-0.08 to +0.10) | +0.02 (-0.02 to +0.07) | 0 to 2; 0 to 1 |
+
+Table eTable27b. Adaptive minus fixed net correct gain (percentage points; 95% interval from resampling participants and contexts together) for each prior and each estimator of eTable 27, GroupKFold assignment.
+
+| Prior | Posterior shape only | Plus prior entropy | Plus flashes | Plus both |
+|---|---|---|---|---|
+| EleutherAI/pythia-12b | +0.18 (-0.13 to +0.56) | +0.21 (-0.07 to +0.59) | +0.12 (-0.13 to +0.49) | +0.12 (-0.13 to +0.49) |
+| Qwen/Qwen2.5-1.5B | -0.06 (-0.27 to 0.00) | -0.12 (-0.43 to +0.07) | -0.12 (-0.43 to +0.07) | -0.06 (-0.27 to 0.00) |
+| Qwen/Qwen2.5-14B | -0.09 (-0.39 to +0.15) | -0.06 (-0.40 to +0.20) | -0.03 (-0.17 to 0.00) | -0.09 (-0.41 to +0.24) |
+| Qwen/Qwen2.5-32B | +0.15 (-0.16 to +0.53) | +0.15 (-0.16 to +0.53) | +0.06 (-0.35 to +0.46) | +0.06 (-0.35 to +0.46) |
+| Qwen/Qwen2.5-3B | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| Qwen/Qwen3.5-27B | -0.06 (-0.27 to +0.13) | -0.06 (-0.27 to +0.13) | -0.06 (-0.31 to +0.22) | -0.06 (-0.27 to +0.13) |
+| Qwen/Qwen3.6-35B-A3B | -0.09 (-0.43 to +0.14) | -0.12 (-0.42 to +0.05) | -0.18 (-0.52 to +0.03) | -0.18 (-0.52 to +0.03) |
+| allenai/OLMo-2-1124-7B-Instruct | +0.77 (+0.20 to +1.51) | +0.77 (+0.20 to +1.51) | +0.74 (+0.18 to +1.49) | +0.74 (+0.18 to +1.49) |
+| deepseek-ai/DeepSeek-V2-Lite | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | -0.06 (-0.33 to +0.24) | -0.06 (-0.33 to +0.24) |
+| google/gemma-2-27b | -0.21 (-0.65 to +0.16) | -0.09 (-0.39 to +0.12) | -0.12 (-0.54 to +0.25) | -0.15 (-0.58 to +0.27) |
+| google/gemma-2-2b-it | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| google/gemma-2-9b | +0.03 (-0.65 to +0.91) | 0.00 (-0.53 to +0.70) | +0.18 (-0.55 to +1.11) | +0.18 (-0.55 to +1.11) |
+| google/gemma-4-12b-it | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| google/recurrentgemma-2b | +0.24 (0.00 to +0.70) | +0.24 (0.00 to +0.70) | +0.21 (-0.10 to +0.72) | +0.21 (-0.10 to +0.72) |
+| gpt2 | 0.00 (-0.19 to +0.16) | +0.03 (-0.26 to +0.30) | +0.06 (-0.24 to +0.36) | +0.06 (-0.24 to +0.36) |
+| gpt2-large | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| meta-llama/Llama-3.1-8B-Instruct | -0.09 (-0.63 to +0.43) | -0.06 (-0.56 to +0.45) | -0.18 (-0.63 to +0.15) | -0.21 (-0.55 to 0.00) |
+| mistralai/Mistral-7B-v0.3 | -0.06 (-0.31 to +0.09) | -0.06 (-0.31 to +0.09) | -0.09 (-0.40 to +0.08) | -0.09 (-0.40 to +0.08) |
+| mistralai/Mixtral-8x7B-v0.1 | -0.09 (-0.33 to +0.12) | -0.15 (-0.57 to +0.17) | 0.00 (0.00 to 0.00) | -0.21 (-0.62 to +0.08) |
+| ngram5 | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| ngram5_kn | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| ngram5_wiki_kn | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) |
+| openai/gpt-oss-20b | 0.00 (-0.33 to +0.30) | 0.00 (-0.33 to +0.30) | 0.00 (-0.33 to +0.30) | 0.00 (-0.33 to +0.30) |
+| state-spaces/mamba-2.8b-hf | 0.00 (0.00 to 0.00) | 0.00 (0.00 to 0.00) | -0.18 (-0.69 to +0.24) | -0.18 (-0.69 to +0.24) |
+
+Table eTable28. Calibration of the neural posterior's top-1 probability within five equal-count bins of its entropy, before and after one global temperature fitted on the training participants of each fold (temperatures 2.94 to 3.22). Gap is the mean top-1 probability minus the observed accuracy of the neural argmax, in percentage points; intervals are 95% intervals from resampling participants (2,000 resamples). Expected calibration error (ten equal-width confidence bins): 0.167 before and 0.049 after scaling. At a given scaled top-1 probability, the log-odds that the neural argmax is correct changed by -0.36 per standard deviation of entropy (95% interval, -0.61 to -0.12). Bin 1 holds selections whose posterior sits at the 1e-12 probability floor (entropy about 1.4e-09 bits), so bins 1 and 2 are separated at numerical precision.
+
+| Entropy bin | Selections | Entropy range (bits) | Observed accuracy | Mean top-1 probability | Mean top-1 probability after scaling | Gap before scaling (points) | Gap after scaling (points) |
+|---|---|---|---|---|---|---|---|
+| 1 | 675 | 1.4e-09 to 1.48e-09 | 0.999 (0.995 to 1.000) | 1.000 | 0.995 | +0.15 (0.00 to +0.50) | -0.35 (-0.55 to +0.04) |
+| 2 | 674 | 1.49e-09 to 0.00145 | 0.970 (0.947 to 0.987) | 1.000 | 0.963 | +2.97 (+1.26 to +5.32) | -0.76 (-2.53 to +1.44) |
+| 3 | 675 | 0.00146 to 0.152 | 0.807 (0.720 to 0.882) | 0.995 | 0.715 | +18.77 (+11.31 to +27.53) | -9.25 (-16.82 to -0.19) |
+| 4 | 674 | 0.152 to 0.998 | 0.558 (0.468 to 0.648) | 0.891 | 0.447 | +33.28 (+24.11 to +42.37) | -11.13 (-20.17 to -1.90) |
+| 5 | 675 | 0.998 to 5.04 | 0.256 (0.207 to 0.315) | 0.539 | 0.225 | +28.25 (+23.66 to +32.59) | -3.11 (-8.43 to +2.05) |
+
+Table eTable29. Fair comparison of a tuned fixed weight with a tuned adaptive weight (nested anchor selection) when the language-model prior is scored in reduced numerical precision. GPT-2 was scored on all 951 contexts on the CPU in 32-bit, bfloat16 and float16 precision with the scorer used for the stored prior, and each version replaced the stored prior for every selection. Net correct gain is in absolute units; differences are in percentage points.
+
+| Prior version | Contexts with a changed top-ranked symbol | Largest absolute difference to the stored prior | Tuned fixed arm, net correct gain | Tuned adaptive arm, net correct gain | Difference, adaptive minus fixed (points; crossed 95% interval) | Participant-only 95% interval (points) | Selections whose outcome differs from the stored prior, fixed / adaptive arm | Chosen weight and anchor in the five folds |
+|---|---|---|---|---|---|---|---|---|
+| gpt2, stored prior |  |  | 0.0193 | 0.0193 | 0.00 (-0.19 to +0.16) | -0.09 to +0.09 |  |  |
+| gpt2, float32 | 0 of 951 | 2.09e-05 | 0.0193 | 0.0193 | 0.00 (-0.19 to +0.16) | -0.09 to +0.09 | 0 / 0 | 1, 1, 1, 1, 1; (0.9, 1.1), (0.9, 1.1), (0.9, 1.1), (1, 1), (0.9, 1.1) |
+| gpt2, bfloat16 | 15 of 951 | 8.46e-02 | 0.0196 | 0.0196 | 0.00 (-0.30 to +0.34) | -0.16 to +0.17 | 7 / 5 | 1, 1, 1, 1, 1; (0.8, 1.25), (0.9, 1.1), (0.9, 1.1), (0.8, 1.25), (0.9, 1.1) |
+| gpt2, float16 | 1 of 951 | 7.47e-03 | 0.0196 | 0.0190 | -0.06 (-0.25 to 0.00) | -0.14 to 0.00 | 1 / 1 | 1, 1, 1, 1, 1; (1, 1), (1, 1), (0.9, 1.1), (1, 1), (1, 1) |
+
+Table eTable30. Replay with decoded history for GPT-2, the Kneser-Ney 5-gram and Qwen2.5-1.5B. The language model sees the symbols the fused decoder emitted earlier in the phrase instead of the true prefix; no correction of an error is possible. The fixed policy is replayed at the weight tuned under the true prefix (participant bootstrap interval). In the fair comparison both arms are tuned inside the decoded-history setting on the training participants of each of five folds (crossed participant-and-context interval). Qwen2.5-1.5B was queried on the CPU in 32-bit precision.
+
+| Prior | Weight tuned under the true prefix | Net correct gain, true prefix | Net correct gain, decoded history, same weight | Difference, decoded minus true prefix (95% CI) | Share of the benefit lost | Best fixed weight in the five folds, decoded history | Anchor chosen in the five folds | Fixed arm, net correct gain, decoded history | Adaptive arm, net correct gain, decoded history | Adaptive minus fixed (crossed 95% CI) | Distinct decoded contexts scored |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| GPT-2 | 1 | 0.0193 | 0.0065 | -0.0127 (-0.0201 to -0.0068) | 66% | 2, 2, 2, 2, 2 | (2, 2), (2, 2), (2, 2), (2, 2), (2, 2) | 0.0101 | 0.0101 | +0.0000 (+0.0000 to +0.0000) | 3,229 |
+| 5-gram, Kneser-Ney | 0.5 | 0.0895 | 0.0092 | -0.0803 (-0.1048 to -0.0566) | 90% | 1, 1, 1, 1, 1 | (1, 1), (1, 1), (1, 1), (1, 1), (1, 1) | 0.0365 | 0.0365 | +0.0000 (+0.0000 to +0.0000) | 2,817 |
+| Qwen2.5-1.5B | 1 | 0.0252 | 0.0018 | -0.0234 (-0.0339 to -0.0146) | 93% | 2, 2, 2, 2, 2 | (2, 2), (2, 2), (2, 2), (2, 2), (2, 2) | 0.0113 | 0.0113 | +0.0000 (+0.0000 to +0.0000) | 3,559 |
+
+Table eTable31. Tie-aware check of the reachable-symbol shares over the default adaptive range (0.25 to 4) for all 24 priors (80,952 selection-by-prior pairs). The grid set is the argmax at the five grid weights; the exact set is the set of symbols that win on an open sub-interval, from the winner in every interval between consecutive crossings of the 36 score lines; with ties counted, a symbol within 1e-12 of the maximum at a grid weight, a crossing or an end of the range is also reachable. Every set also holds the neural-only symbol.
+
+| Prior | One reachable symbol on the five-point grid (%) | One reachable symbol, exact over 0.25 to 4 (%) | One reachable symbol, exact set with ties counted (%) | Selections with one grid symbol that gain a symbol between grid points | Selections whose exact set differs from the grid set | Selections with a tie at a grid weight | Selections where the envelope walk and the independent sets differ |
+|---|---|---|---|---|---|---|---|
+| EleutherAI/pythia-12b | 63.92 | 63.92 | 63.92 | 0 | 85 | 0 | 0 |
+| Qwen/Qwen2.5-1.5B | 63.77 | 63.77 | 63.77 | 0 | 91 | 0 | 0 |
+| Qwen/Qwen2.5-14B | 63.68 | 63.68 | 63.68 | 0 | 107 | 0 | 0 |
+| Qwen/Qwen2.5-32B | 63.92 | 63.92 | 63.92 | 0 | 97 | 0 | 0 |
+| Qwen/Qwen2.5-3B | 59.38 | 59.38 | 59.38 | 0 | 100 | 0 | 0 |
+| Qwen/Qwen3.5-27B | 67.24 | 67.24 | 67.24 | 0 | 74 | 0 | 0 |
+| Qwen/Qwen3.6-35B-A3B | 64.60 | 64.60 | 64.60 | 0 | 92 | 0 | 0 |
+| allenai/OLMo-2-1124-7B-Instruct | 53.87 | 53.87 | 53.87 | 0 | 96 | 0 | 0 |
+| deepseek-ai/DeepSeek-V2-Lite | 65.43 | 65.43 | 65.43 | 0 | 72 | 0 | 0 |
+| google/gemma-2-27b | 68.19 | 68.19 | 68.19 | 0 | 69 | 0 | 0 |
+| google/gemma-2-2b-it | 53.69 | 53.69 | 53.69 | 0 | 159 | 2 | 0 |
+| google/gemma-2-9b | 57.16 | 57.16 | 57.16 | 0 | 129 | 0 | 0 |
+| google/gemma-4-12b-it | 61.28 | 61.28 | 61.28 | 0 | 83 | 0 | 0 |
+| google/recurrentgemma-2b | 67.54 | 67.54 | 67.54 | 0 | 68 | 0 | 0 |
+| gpt2 | 66.85 | 66.85 | 66.85 | 0 | 66 | 0 | 0 |
+| gpt2-large | 66.41 | 66.41 | 66.41 | 0 | 85 | 0 | 0 |
+| meta-llama/Llama-3.1-8B-Instruct | 64.45 | 64.45 | 64.45 | 0 | 75 | 0 | 0 |
+| mistralai/Mistral-7B-v0.3 | 72.13 | 72.13 | 72.13 | 0 | 54 | 0 | 0 |
+| mistralai/Mixtral-8x7B-v0.1 | 71.27 | 71.27 | 71.27 | 0 | 55 | 0 | 0 |
+| ngram5 | 72.28 | 72.28 | 72.28 | 0 | 46 | 4 | 0 |
+| ngram5_kn | 78.42 | 78.42 | 78.42 | 0 | 31 | 3 | 0 |
+| ngram5_wiki_kn | 80.49 | 80.49 | 80.31 | 0 | 16 | 8 | 0 |
+| openai/gpt-oss-20b | 63.50 | 63.50 | 63.50 | 0 | 86 | 0 | 0 |
+| state-spaces/mamba-2.8b-hf | 63.65 | 63.65 | 63.65 | 0 | 84 | 0 | 0 |
+| All 24 priors |  |  |  | 0 | 1920 | 17 | 0 |

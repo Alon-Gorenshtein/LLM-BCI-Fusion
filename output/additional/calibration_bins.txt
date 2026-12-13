@@ -1,0 +1,8 @@
+Temperature by fold: [3.065, 2.938, 3.219, 3.216, 3.178]
+ECE raw 0.1668; scaled 0.0492
+bin 1 n=675 entropy 0.0000-0.0000: acc 0.999, conf raw 1.000 scaled 0.995; gap raw +0.001 (-0.000 to +0.005), scaled -0.004 (-0.006 to +0.000)
+bin 2 n=674 entropy 0.0000-0.0014: acc 0.970, conf raw 1.000 scaled 0.963; gap raw +0.030 (+0.013 to +0.053), scaled -0.008 (-0.025 to +0.014)
+bin 3 n=675 entropy 0.0015-0.1521: acc 0.807, conf raw 0.995 scaled 0.715; gap raw +0.188 (+0.113 to +0.275), scaled -0.092 (-0.168 to -0.002)
+bin 4 n=674 entropy 0.1522-0.9981: acc 0.558, conf raw 0.891 scaled 0.447; gap raw +0.333 (+0.241 to +0.424), scaled -0.111 (-0.202 to -0.019)
+bin 5 n=675 entropy 0.9981-5.0413: acc 0.256, conf raw 0.539 scaled 0.225; gap raw +0.282 (+0.237 to +0.326), scaled -0.031 (-0.084 to +0.021)
+entropy coefficient given scaled confidence: -0.358 (-0.615 to -0.125)

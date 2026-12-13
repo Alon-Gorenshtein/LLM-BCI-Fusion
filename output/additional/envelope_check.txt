@@ -1,0 +1,10 @@
+{
+ "open_symbol_absent_from_grid_tie_set": 1920,
+ "open_symbol_absent_from_grid_argmax_when_grid_has_two_or_more": 1920,
+ "one_symbol_on_grid_gains_symbol": 0,
+ "walk_differs_from_open": 0,
+ "closed_differs_from_open": 17,
+ "grid_has_tie": 17,
+ "open_differs_from_grid_argmax": 1920
+}
+pairs 80952

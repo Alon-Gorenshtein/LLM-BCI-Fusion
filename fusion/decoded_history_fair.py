@@ -1,6 +1,6 @@
 """Fair adaptive-versus-fixed comparison inside the decoded-history setting.
 
-Every earlier comparison conditioned the language model on the true copy-spelling prefix. Here the
+The other comparisons condition the language model on the true copy-spelling prefix. Here the
 language model sees only the symbols the fused decoder itself emitted, so an error enters the next
 context, as it would in closed-loop use. Both arms are tuned inside this setting: for each
 participant-grouped fold, the best single beta and the best adaptive anchor are chosen from the
@@ -25,13 +25,16 @@ _KEY = list(KEY_COLUMNS)
 class CachedPrior:
     """Memoises prior(context) so repeated decoded contexts cost one language-model call."""
 
-    def __init__(self, prior):
+    def __init__(self, prior, log_every: int | None = None):
         self._prior = prior
         self._cache: dict[str, np.ndarray] = {}
+        self._log_every = log_every
 
     def prior(self, context: str):
         if context not in self._cache:
             self._cache[context] = self._prior.prior(context)
+            if self._log_every and len(self._cache) % self._log_every == 0:
+                print(f"language-model calls: {len(self._cache)}", flush=True)
         return self._cache[context]
 
 

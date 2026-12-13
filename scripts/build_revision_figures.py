@@ -1,6 +1,7 @@
-"""Figures added or rebuilt for the revision. Run after the revision analyses have written
-output/revision/*.json. Figure 1 is the study flow diagram; Figure 2 is the 24-prior fair
-comparison (adaptive minus fixed, nested anchor selection, crossed intervals).
+"""Figures built from the analysis outputs in output/revision/ and output/additional/. Figure 1 is the study
+flow diagram; Figure 2 is the 24-prior fair comparison (adaptive minus fixed, nested anchor selection,
+crossed intervals); Figure 4 shows the reachable symbols, the controller and flagging results and the
+decoded-history replay; eFigure 5 shows the calibration of the neural posterior by entropy bin.
 """
 from __future__ import annotations
 
@@ -15,11 +16,12 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
-from figure_kit import BLUE, GREY, LABEL, MUTED, display_name, faint_grid, save, set_style
+from figure_kit import BLUE, GREY, LABEL, MUTED, display_name, faint_grid, panel, save, set_style
 
 ROOT = Path(__file__).resolve().parents[1]
 FIG_DIR = ROOT / "output" / "figures"
 REV = ROOT / "output" / "revision"
+ADDITIONAL = ROOT / "output" / "additional"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 
 
@@ -45,42 +47,49 @@ def _arrow(ax, x0, y0, x1, y1):
 
 
 def figure_flow(n_priors: int = 24):
-    """Study flow: data, posteriors, the all-prior comparison, and the further analyses with the priors each uses."""
+    """Study design: the data, the two posterior sources, the fusion, and the two scopes of analysis (all priors, or the two
+    representative priors). The analyses read the same stored posteriors independently, so the arrows end at the scope
+    panels, not at individual analyses; the figure carries no figure, table or section numbers (Table 1 does that)."""
+    from matplotlib.patches import FancyBboxPatch
     set_style()
-    fig, ax = plt.subplots(figsize=(5.5, 4.2))
+    fig, ax = plt.subplots(figsize=(5.5, 3.6))      # 0.9 of the height for 0.9 of the axes range: box sizes in inches unchanged
     fig.subplots_adjust(left=0.005, right=0.995, top=0.995, bottom=0.005)   # the diagram uses the full width
     ax.set_xlim(0, 1)
-    ax.set_ylim(0, 1)
+    ax.set_ylim(0.065, 0.965)
     ax.axis("off")
 
-    a = _box(ax, 0.085, 0.50, 0.15, ["BigP3BCI", "archive", "4 studies", "47 people", "with ALS", "3,373 selections", "951 contexts"], bold_n=2)
-    n = _box(ax, 0.315, 0.74, 0.23, ["Neural posterior", "36 symbols per", "selection; session-", "specific decoders"])
-    l = _box(ax, 0.315, 0.26, 0.23, [f"{n_priors} language-model", "priors", "3 character n-grams", "21 causal language", "models, 124M to", "46.7B parameters"], bold_n=2)
-    f = _box(ax, 0.560, 0.50, 0.17, ["Fair", "comparison", "best fixed weight", "versus tuned", "adaptive weight,", f"all {n_priors} priors"],
-             edge=BLUE, lw=1.6, bold_n=2)
-    ax.text(0.560, f[2] - 0.022, "Figure 2", ha="center", va="top", fontsize=TEXT, color=BLUE, fontweight="bold")
+    a = _box(ax, 0.095, 0.50, 0.17, ["BigP3BCI archive", "4 studies", "47 people with ALS", "3,373 selections", "951 contexts"])
+    n = _box(ax, 0.335, 0.745, 0.20, ["Neural posterior", "session-specific", "decoders, 36 symbols"])
+    l = _box(ax, 0.335, 0.255, 0.20, [f"{n_priors} language-model", "priors", "3 character n-grams", "21 language models"])
+    f = _box(ax, 0.570, 0.50, 0.15, ["Fusion", "fixed versus", "trial-adaptive", "weight"], edge=BLUE, lw=1.6)
 
-    ax.text(0.830, 0.985, "Further analyses", ha="center", va="center", fontsize=TEXT + 0.4, fontweight="bold", color=LABEL)
-    ax.text(0.830, 0.945, "GPT-2 and 5-gram unless noted", ha="center", va="center", fontsize=TEXT - 0.1, color=MUTED, style="italic")
-    analyses = [
-        ["Naive comparison", "(beta = 1), Fig. 3"],
-        ["Naive sweep (beta = 1)", f"all {n_priors} priors, eTable 4b"],
-        ["Reachable symbols", f"all {n_priors} priors, Fig. 4a"],
-        ["Three further controllers", "Sec. 3.5, Fig. 4b"],
-        ["Error flagging", "Fig. 4c"],
-        ["Replay with decoded", "history, Fig. 4d"],
-    ]
-    left_edges = []
-    for i, text in enumerate(analyses):
-        edges = _box(ax, 0.830, 0.855 - i * 0.150, 0.31, text, bold_first=False)
-        left_edges.append((edges[0], (edges[2] + edges[3]) / 2))
+    def panel(x0, y0, x1, y1, header, sub, items, accent_first=False, pitch=0.082):
+        ax.add_patch(FancyBboxPatch((x0, y0), x1 - x0, y1 - y0, boxstyle="round,pad=0.004,rounding_size=0.014",
+                                    linewidth=1.0, edgecolor=MUTED, facecolor="#F8F9FA", zorder=2))
+        ax.text((x0 + x1) / 2, y1 - 0.045, header, ha="center", va="center", fontsize=TEXT + 0.4, fontweight="bold", color=LABEL, zorder=3)
+        if sub:
+            ax.text((x0 + x1) / 2, y1 - 0.095, sub, ha="center", va="center", fontsize=TEXT - 0.2, color=MUTED, style="italic", zorder=3)
+        top = y1 - (0.165 if sub else 0.125)
+        for i, item in enumerate(items):
+            ax.text(x0 + 0.03, top - i * pitch, item, ha="left", va="center", fontsize=TEXT, zorder=3,
+                    color=BLUE if (accent_first and i == 0) else LABEL, fontweight="bold" if (accent_first and i == 0) else "normal")
+        return x0, (y0 + y1) / 2
+
+    ax_left = panel(0.700, 0.605, 0.995, 0.945, f"All {n_priors} priors", None,
+                    ["Fair comparison", "Naive sweep (beta = 1)", "Reachable symbols"], accent_first=True)
+    bx_left = panel(0.700, 0.095, 0.995, 0.555, "Two representative priors", "GPT-2 and a 5-gram",
+                    ["Naive comparison (beta = 1)", "Three further controllers", "Error flagging", "Decoded-history replay"],
+                    pitch=0.070)
+
+    ax.text(0.730, 0.125, "Replay also with Qwen2.5-1.5B", ha="left", va="center", fontsize=TEXT - 1.0, color=MUTED,
+            style="italic", zorder=3)
 
     _arrow(ax, a[1], 0.56, n[0], 0.70)
     _arrow(ax, a[1], 0.44, l[0], 0.30)
-    _arrow(ax, n[1], 0.70, f[0], 0.58)
-    _arrow(ax, l[1], 0.30, f[0], 0.42)
-    for x_left, y_mid in left_edges:
-        _arrow(ax, f[1], 0.50, x_left, y_mid)
+    _arrow(ax, n[1], 0.72, f[0], 0.58)
+    _arrow(ax, l[1], 0.28, f[0], 0.42)
+    _arrow(ax, f[1], 0.56, ax_left[0], ax_left[1])
+    _arrow(ax, f[1], 0.44, bx_left[0], bx_left[1])
     save(fig, str(FIG_DIR / "Figure1"))
 
 
@@ -142,7 +151,7 @@ def figure4():
     """Mechanism and deployment, drawn at its printed width (5.6 in) so that every label prints at 7.5 pt or more:
     (a) reachable symbols by weight range, (b) what the arbitration controller's overrides did, (c) risk-coverage
     curves for error flagging, (d) replay with decoded history."""
-    from hochberg_kit import apply_style, _txt_on_viridis, panel as hpanel, save as hsave, KEY, ACCENT3, INK, CONTEXT, ERROR, MUTED as HMUTED
+    from hochberg_kit import apply_style, _txt_on_viridis, panel as hpanel, save as hsave, KEY, ACCENT2, ACCENT3, INK, CONTEXT, ERROR, MUTED as HMUTED
     plt.rcdefaults()
     apply_style()
     env = json.loads((REV / "envelope.json").read_text())["priors"]
@@ -241,9 +250,13 @@ def figure4():
     # ---- (d) replay with decoded history
     ax = fig.add_subplot(gs[1, 1])
     comparisons = [("Fixed policy:\ndecoded minus\ntrue prefix", "fixed"), ("Adaptive minus\nfixed, decoded\nhistory", "adaptive")]
-    marker = {"gpt2": "o", "ngram5_kn": "s"}
-    for pr, off in zip(priors, (0.17, -0.17)):
-        f = REV / f"decoded_fair_{pr}.json"
+    qwen = "Qwen/Qwen2.5-1.5B"
+    priors_d = (*priors, qwen)
+    label_d = {**label, qwen: "Qwen2.5-1.5B"}
+    color_d = {**color, qwen: ACCENT2}
+    marker = {"gpt2": "o", "ngram5_kn": "s", qwen: "^"}
+    for pr, off in zip(priors_d, (0.24, 0.0, -0.24)):
+        f = (ADDITIONAL if pr == qwen else REV) / f"decoded_fair_{pr.replace('/', '_')}.json"
         if not f.exists():
             continue
         d = json.loads(f.read_text())
@@ -253,8 +266,8 @@ def figure4():
         for k, (_, key) in enumerate(comparisons):
             pt, lo, hi = vals[key]
             y = 1 - k + off
-            ax.errorbar(pt, y, xerr=[[pt - lo], [hi - pt]], fmt=marker[pr], color=color[pr], ecolor=color[pr], elinewidth=1.8,
-                        capsize=3.5, markersize=6, markeredgecolor="white", zorder=3, label=label[pr] if k == 0 else None)
+            ax.errorbar(pt, y, xerr=[[pt - lo], [hi - pt]], fmt=marker[pr], color=color_d[pr], ecolor=color_d[pr], elinewidth=1.8,
+                        capsize=3.5, markersize=6, markeredgecolor="white", zorder=3, label=label_d[pr] if k == 0 else None)
     ax.axvline(0, color=HMUTED, lw=0.9, linestyle=(0, (4, 3)), zorder=1)
     ax.set_yticks([1, 0])
     ax.set_yticklabels([c[0] for c in comparisons], fontsize=7.5)
@@ -263,16 +276,70 @@ def figure4():
     ax.set_xticks([-0.10, -0.05, 0.0])
     ax.set_xticklabels(["-0.10", "-0.05", "0.00"], fontsize=7.5)
     ax.set_xlabel("Difference in\nnet correct gain", fontsize=8)
-    ax.legend(handles=[plt.Line2D([], [], marker=marker[pr], linestyle="", color=color[pr], markersize=6) for pr in priors],
-              labels=[label[pr] for pr in priors], fontsize=7.5, frameon=False, loc="lower left", handletextpad=0.2, borderaxespad=0.1)
+    ax.legend(handles=[plt.Line2D([], [], marker=marker[pr], linestyle="", color=color_d[pr], markersize=6) for pr in priors_d],
+              labels=[label_d[pr] for pr in priors_d], fontsize=7.5, frameon=False, loc="lower left", handletextpad=0.2, borderaxespad=0.1)
     faint_grid(ax, axis="x")
     hpanel(ax, "d", dx=-0.62, dy=1.12)
 
     hsave(fig, str(FIG_DIR / "Figure4"))
 
 
+def efigure5(path: Path | None = None):
+    """Reliability of the neural posterior's top-1 probability across five equal-count bins of its entropy, before and
+    after one global temperature (fitted out of fold). (a) Observed accuracy against mean confidence per bin;
+    (b) the gap (mean confidence minus accuracy) per bin with 95% intervals from resampling participants."""
+    set_style()
+    data = json.loads((path or ROOT / "output" / "additional" / "calibration_bins.json").read_text())
+    bins = data["bins"]
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(7.0, 3.3), gridspec_kw={"width_ratios": [1, 1.15]})
+    fig.subplots_adjust(wspace=0.38)
+
+    ax.plot([0, 1], [0, 1], color="#9CA3AF", lw=0.8, linestyle="--", zorder=1)
+    for i, b in enumerate(bins):
+        ax.plot([b["mean_confidence_raw"], b["mean_confidence_scaled"]], [b["accuracy"]] * 2, color=GREY, lw=0.9, zorder=2)
+    ax.errorbar([b["mean_confidence_raw"] for b in bins], [b["accuracy"] for b in bins],
+                yerr=[[b["accuracy"] - b["accuracy_ci"][0] for b in bins], [b["accuracy_ci"][1] - b["accuracy"] for b in bins]],
+                fmt="o", mfc="white", color=MUTED, ecolor=MUTED, elinewidth=1.0, capsize=2, markersize=5.5, zorder=3,
+                label="Neural posterior")
+    ax.errorbar([b["mean_confidence_scaled"] for b in bins], [b["accuracy"] for b in bins],
+                yerr=[[b["accuracy"] - b["accuracy_ci"][0] for b in bins], [b["accuracy_ci"][1] - b["accuracy"] for b in bins]],
+                fmt="o", color=BLUE, ecolor=BLUE, elinewidth=1.0, capsize=2, markersize=5.5, zorder=4,
+                label="After one global temperature")
+    for i, b in enumerate(bins):
+        ax.annotate(str(b["bin"]), (b["mean_confidence_scaled"], b["accuracy"]), textcoords="offset points", xytext=(-9, 3),
+                    fontsize=7, color=BLUE)
+    ax.set_xlim(0.1, 1.04)
+    ax.set_ylim(0.1, 1.04)
+    ax.set_xlabel("Mean top-1 probability in the bin", fontsize=8)
+    ax.set_ylabel("Observed accuracy of the neural argmax", fontsize=8)
+    ax.tick_params(labelsize=8)
+    ax.legend(loc="upper left", fontsize=7.2, frameon=False, handletextpad=0.3)
+    faint_grid(ax, axis="both")
+    panel(ax, "a")
+
+    xs = np.arange(len(bins))
+    off = 0.14
+    bx.axhline(0, color="#9CA3AF", lw=0.8, linestyle="--", zorder=1)
+    bx.errorbar(xs - off, [100 * b["gap_raw"] for b in bins],
+                yerr=[[100 * (b["gap_raw"] - b["gap_raw_ci"][0]) for b in bins], [100 * (b["gap_raw_ci"][1] - b["gap_raw"]) for b in bins]],
+                fmt="o", mfc="white", color=MUTED, ecolor=MUTED, elinewidth=1.0, capsize=2, markersize=5.5, zorder=3)
+    bx.errorbar(xs + off, [100 * b["gap_scaled"] for b in bins],
+                yerr=[[100 * (b["gap_scaled"] - b["gap_scaled_ci"][0]) for b in bins], [100 * (b["gap_scaled_ci"][1] - b["gap_scaled"]) for b in bins]],
+                fmt="o", color=BLUE, ecolor=BLUE, elinewidth=1.0, capsize=2, markersize=5.5, zorder=4)
+    bx.set_xticks(xs)
+    bx.set_xticklabels([str(b["bin"]) for b in bins], fontsize=8)
+    bx.set_xlabel("Entropy bin of the neural posterior (1, lowest; 5, highest)", fontsize=8)
+    bx.set_ylabel("Mean top-1 probability minus accuracy\n(percentage points)", fontsize=8)
+    bx.tick_params(axis="y", labelsize=8)
+    faint_grid(bx, axis="y")
+    panel(bx, "b")
+    save(fig, str(FIG_DIR / "eFigure5"))
+
+
 if __name__ == "__main__":
     which = sys.argv[1:] or ["flow", "ladder", "mechanism"]
+    if "calibration" in which:
+        efigure5()
     if "mechanism" in which:
         figure4()
     if "flow" in which:

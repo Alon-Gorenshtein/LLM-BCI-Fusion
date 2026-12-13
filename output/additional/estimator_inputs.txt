@@ -1,0 +1,4 @@
+posterior_shape_only: AUROC (GroupKFold) 0.8677; fair comparison: identical 9, favour adaptive 1, favour fixed 0, cross zero 14, pooled +0.00026 (-0.00054 to +0.00118)
+plus_prior_entropy: AUROC (GroupKFold) 0.8624 to 0.8674; fair comparison: identical 9, favour adaptive 1, favour fixed 0, cross zero 14, pooled +0.00028 (-0.00039 to +0.00106)
+plus_flashes: AUROC (GroupKFold) 0.8546; fair comparison: identical 8, favour adaptive 1, favour fixed 0, cross zero 15, pooled +0.00015 (-0.00070 to +0.00107)
+plus_both: AUROC (GroupKFold) 0.8526 to 0.8563; fair comparison: identical 7, favour adaptive 1, favour fixed 0, cross zero 16, pooled +0.00004 (-0.00083 to +0.00098)
